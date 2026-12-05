@@ -1,7 +1,7 @@
 {
  "domain": "masterbucks.com",
- "generated_at": "2026-12-05T12:46:10.521Z",
- "head": "c29348c9b3a0c20993d3376698878fb5c4f39ba5",
+ "generated_at": "2026-12-05T22:32:04.981Z",
+ "head": "5b38648dc3a9b0cfc19bcf938c94838b30204c35",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -23505,6 +23505,25 @@
    "queried_at": "2026-12-05T12:45:32.427Z",
    "fields_hash": "e712b5ce396a86e144bf80343162bd1de17d5a252162915c5e077d490ebe93aa",
    "raw_hash": "42fa65b2d3df8ab45d9c582f79cf70aab19305714c5b6e3b315372c1fe75bdeb",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
+    "updated"
+   ],
+   "anomalies": [],
+   "first": false
+  },
+  {
+   "commit": "5b38648dc3a9b0cfc19bcf938c94838b30204c35",
+   "committed_at": "2026-12-05T22:32:00Z",
+   "run_id": "47577219701",
+   "path": "snapshots/2026-12-05/masterbucks.com.json",
+   "blob": "1a2e1ef6cf7e2904adfab3e43e6dd9b5aacde5aa",
+   "date": "2026-12-05",
+   "queried_at": "2026-12-05T22:31:27.372Z",
+   "fields_hash": "973a1079f4a7b46c4fad3b31b3bdf808df49af9bf9057213877e6f01aacdbd7c",
+   "raw_hash": "a00b99bf0b6b1752d0b2c908f7f9abc24ff5fbea376dae98c1985249a39be5f3",
    "fields_hash_ok": true,
    "raw_hash_ok": true,
    "hash_changed": true,
