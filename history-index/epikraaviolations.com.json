@@ -1,7 +1,7 @@
 {
  "domain": "epikraaviolations.com",
- "generated_at": "2026-12-07T01:33:33.309Z",
- "head": "fbf690a5681f11bbcec63641fe9836c2124848cd",
+ "generated_at": "2026-12-07T14:22:57.101Z",
+ "head": "702607d83856d5ee0bd3d460ede052815ffeca3d",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -23674,6 +23674,25 @@
    "queried_at": "2026-12-07T01:32:37.852Z",
    "fields_hash": "6ad4804521b2acaa7cc4b466c1fc7028577ee2b044592dc0c11cfbe89919951c",
    "raw_hash": "9d0d0d2470f542b9486818e94ac61799edc7a05a3bf74cb66c078138fe4f1d33",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
+    "updated"
+   ],
+   "anomalies": [],
+   "first": false
+  },
+  {
+   "commit": "702607d83856d5ee0bd3d460ede052815ffeca3d",
+   "committed_at": "2026-12-07T14:22:52Z",
+   "run_id": "47840786079",
+   "path": "snapshots/2026-12-07/epikraaviolations.com.json",
+   "blob": "b4a38c042f75c92fcf453aea9e75607b4bf3277b",
+   "date": "2026-12-07",
+   "queried_at": "2026-12-07T14:22:00.335Z",
+   "fields_hash": "6ec060f61156a552979a1e51d49df065211ff90a779f66f30a661413d43971d5",
+   "raw_hash": "f838f4d864f23411dc5d0c287e272158376d6e92810183e245d2d49e41f3cd8a",
    "fields_hash_ok": true,
    "raw_hash_ok": true,
    "hash_changed": true,
