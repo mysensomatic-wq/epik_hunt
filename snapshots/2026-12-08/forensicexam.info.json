@@ -1,7 +1,7 @@
 {
   "domain": "forensicexam.info",
   "date": "2026-12-08",
-  "queried_at": "2026-12-08T04:42:44.828Z",
+  "queried_at": "2026-12-08T19:53:10.818Z",
   "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
   "fields_hash": "5a4f9e3e883bfbb38c6a6bd438c72a1060916e1286897e4dd59ce3b736c0e3bc",
   "parsed": {
@@ -33,12 +33,12 @@
         "epik": {
           "url": "https://rdap.epik.com/domain/forensicexam.info",
           "http_status": 404,
-          "fetched_at": "2026-12-08T04:42:49.322Z"
+          "fetched_at": "2026-12-08T19:53:15.340Z"
         },
         "dynadot": {
           "url": "https://rdap.dynadot.com/domain/forensicexam.info",
           "http_status": 404,
-          "fetched_at": "2026-12-08T04:42:51.011Z"
+          "fetched_at": "2026-12-08T19:53:17.046Z"
         }
       }
     },
@@ -52,7 +52,7 @@
   },
   "raw": {
     "registrar": "NOT FOUND\n",
-    "tld": "TLD is not supported.\r\n>>> Last update of WHOIS database: 2026-12-08T04:42:45Z <<<\r\n\r\nTerms of Use: Access to WHOIS information is provided to assist persons in determining the contents of a domain name registration record in the registry database. The data in this record is provided by Identity Digital or the Registry Operator for informational purposes only, and accuracy is not guaranteed. This service is intended only for query-based access. You agree that you will use this data only for lawful purposes and that, under no circumstances will you use this data to (a) allow, enable, or otherwise support the transmission by e-mail, telephone, or facsimile of mass unsolicited, commercial advertising or solicitations to entities other than the data recipient's own existing customers; or (b) enable high volume, automated, electronic processes that send queries or data to the systems of Registry Operator, a Registrar, or Identity Digital except as reasonably necessary to register domain names or modify existing registrations. When using the Whois service, please consider the following: The Whois service is not a replacement for standard EPP commands to the SRS service. Whois is not considered authoritative for registered domain objects. The Whois service may be scheduled for downtime during production or OT&E maintenance periods. Queries to the Whois services are throttled. If too many queries are received from a single IP address within a specified time, the service will begin to reject further queries for a period of time to prevent disruption of Whois service access. Abuse of the Whois system through data mining is mitigated by detecting and limiting bulk query access from single sources. Where applicable, the presence of a [Non-Public Data] tag indicates that such data is not made publicly available due to applicable data privacy laws or requirements. Should you wish to contact the registrant, please refer to the Whois records available through the registrar URL listed above. Access to non-public data may be provided, upon request, where it can be reasonably confirmed that the requester holds a specific legitimate interest and a proper legal basis for accessing the withheld data. Access to this data provided by Identity Digital can be requested by submitting a request via the form found at https://www.identity.digital/about/policies/whois-layered-access/. The Registrar of Record identified in this output may have an RDDS service that can be queried for additional information on how to contact the Registrant, Admin, or Tech contact of the queried domain name. Identity Digital Inc. and Registry Operator reserve the right to modify these terms at any time. By submitting this query, you agree to abide by this policy.\r\n",
+    "tld": "TLD is not supported.\r\n>>> Last update of WHOIS database: 2026-12-08T19:53:11Z <<<\r\n\r\nTerms of Use: Access to WHOIS information is provided to assist persons in determining the contents of a domain name registration record in the registry database. The data in this record is provided by Identity Digital or the Registry Operator for informational purposes only, and accuracy is not guaranteed. This service is intended only for query-based access. You agree that you will use this data only for lawful purposes and that, under no circumstances will you use this data to (a) allow, enable, or otherwise support the transmission by e-mail, telephone, or facsimile of mass unsolicited, commercial advertising or solicitations to entities other than the data recipient's own existing customers; or (b) enable high volume, automated, electronic processes that send queries or data to the systems of Registry Operator, a Registrar, or Identity Digital except as reasonably necessary to register domain names or modify existing registrations. When using the Whois service, please consider the following: The Whois service is not a replacement for standard EPP commands to the SRS service. Whois is not considered authoritative for registered domain objects. The Whois service may be scheduled for downtime during production or OT&E maintenance periods. Queries to the Whois services are throttled. If too many queries are received from a single IP address within a specified time, the service will begin to reject further queries for a period of time to prevent disruption of Whois service access. Abuse of the Whois system through data mining is mitigated by detecting and limiting bulk query access from single sources. Where applicable, the presence of a [Non-Public Data] tag indicates that such data is not made publicly available due to applicable data privacy laws or requirements. Should you wish to contact the registrant, please refer to the Whois records available through the registrar URL listed above. Access to non-public data may be provided, upon request, where it can be reasonably confirmed that the requester holds a specific legitimate interest and a proper legal basis for accessing the withheld data. Access to this data provided by Identity Digital can be requested by submitting a request via the form found at https://www.identity.digital/about/policies/whois-layered-access/. The Registrar of Record identified in this output may have an RDDS service that can be queried for additional information on how to contact the Registrant, Admin, or Tech contact of the queried domain name. Identity Digital Inc. and Registry Operator reserve the right to modify these terms at any time. By submitting this query, you agree to abide by this policy.\r\n",
     "tld_rdap": {
       "error": "HTTP 404"
     },
@@ -63,7 +63,7 @@
       "epik": {
         "url": "https://rdap.epik.com/domain/forensicexam.info",
         "status": 404,
-        "fetched_at": "2026-12-08T04:42:49.322Z",
+        "fetched_at": "2026-12-08T19:53:15.340Z",
         "body": {
           "errorCode": 404,
           "title": "Not Found",
@@ -77,7 +77,7 @@
       "dynadot": {
         "url": "https://rdap.dynadot.com/domain/forensicexam.info",
         "status": 404,
-        "fetched_at": "2026-12-08T04:42:51.011Z",
+        "fetched_at": "2026-12-08T19:53:17.046Z",
         "body": {
           "rdapConformance": [
             "rdap_level_0",
@@ -138,7 +138,7 @@
       }
     },
     "web": {
-      "captured_at": "2026-12-08T04:42:51.380Z",
+      "captured_at": "2026-12-08T19:53:17.422Z",
       "dns": {
         "a": [],
         "ns": [],
@@ -198,7 +198,7 @@
           "title": null,
           "body_sha256": "57f5351b99dc9ff2cc5a8a9fd33cd26ec591e2036662d4ea834b0bd320d5e3a3",
           "error": null,
-          "fetched_at": "2026-12-08T04:42:54.271Z"
+          "fetched_at": "2026-12-08T19:53:20.741Z"
         },
         "sedo": {
           "url": "https://sedo.com/search/details/?domain=forensicexam.info",
@@ -208,9 +208,9 @@
           "mentions": 0,
           "blocked": false,
           "title": "Domain Details Page",
-          "body_sha256": "5de6eff176cc17f79a2e034df979400535d6d858960cc3906d0e804e6cc2041d",
+          "body_sha256": "927e0e06df649a70aeb91501dea5ac646243d0c194f56d570fc8d4fba092d048",
           "error": null,
-          "fetched_at": "2026-12-08T04:42:55.822Z"
+          "fetched_at": "2026-12-08T19:53:22.292Z"
         },
         "atom": {
           "url": "https://www.atom.com/name/forensicexam",
@@ -220,21 +220,21 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "cd17793bde2af2525417cca972f32f8b19b015428dc8d35560bb1f33dadae8cd",
+          "body_sha256": "9552286f73afc81aa7b3378d47038b52ad23db7556318b4559befb0c67ee2f1d",
           "error": null,
-          "fetched_at": "2026-12-08T04:42:57.038Z"
+          "fetched_at": "2026-12-08T19:53:23.510Z"
         },
         "dynadot_market": {
           "url": "https://www.dynadot.com/market/user-listings/forensicexam.info",
-          "http_status": 403,
-          "location": null,
-          "state": "blocked",
+          "http_status": 302,
+          "location": "https://www.dynadot.com/market/user-listings",
+          "state": "unknown",
           "mentions": 0,
-          "blocked": true,
-          "title": "Just a moment...",
-          "body_sha256": "45e08ef4e29ffb5b27e030e32a4640e872cdac0d35f5e817ab8889807c20ea1c",
+          "blocked": false,
+          "title": null,
+          "body_sha256": "e9080b56cd3d6948aa8339d561ba5101f8c5288a5fb757551ee293b84206b654",
           "error": null,
-          "fetched_at": "2026-12-08T04:42:58.266Z"
+          "fetched_at": "2026-12-08T19:53:24.891Z"
         },
         "namecheap_market": {
           "url": "https://www.namecheap.com/market/buynow/forensicexam.info/",
@@ -244,9 +244,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "d631af58be6f5da539a583e16351fe9a73ab1f7897f3fc950a895292138cfe7c",
+          "body_sha256": "05f22b7ecb074a1e98c5175e0f6885d32660d0222cef956ab9ba97470c417214",
           "error": null,
-          "fetched_at": "2026-12-08T04:42:59.488Z"
+          "fetched_at": "2026-12-08T19:53:26.117Z"
         }
       }
     }
