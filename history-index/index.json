@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-09T04:25:32.531Z",
+  "generated_at": "2026-12-09T22:52:32.279Z",
   "generator": "src/history_index.js",
-  "head": "6d30e8a460cbf77d02d5f50cc10cbb57339e3a02",
+  "head": "987da4ca5ab7306001f6abe773722c36084c5b40",
   "repo": "mysensomatic-wq/epik_hunt",
   "note": "Derived from git history of snapshots/. Not evidence by itself: every entry names a commit and blob that can be checked in git.",
   "domains": {
     "cryptoweed.com": {
       "file": "cryptoweed.com.json",
-      "versions": 1167,
-      "hash_changes": 1161,
-      "hash_failures": 0,
-      "first": "2026-04-12T12:33:47-04:00",
-      "last": "2026-12-09T04:25:28Z"
-    },
-    "epikraaviolations.com": {
-      "file": "epikraaviolations.com.json",
-      "versions": 1167,
-      "hash_changes": 1163,
-      "hash_failures": 0,
-      "first": "2026-04-12T12:33:47-04:00",
-      "last": "2026-12-09T04:25:28Z"
-    },
-    "epikroidsarefake.org": {
-      "file": "epikroidsarefake.org.json",
-      "versions": 1167,
-      "hash_changes": 1161,
-      "hash_failures": 0,
-      "first": "2026-04-12T12:33:47-04:00",
-      "last": "2026-12-09T04:25:28Z"
-    },
-    "masterbucks.com": {
-      "file": "masterbucks.com.json",
-      "versions": 1167,
+      "versions": 1168,
       "hash_changes": 1162,
       "hash_failures": 0,
       "first": "2026-04-12T12:33:47-04:00",
-      "last": "2026-12-09T04:25:28Z"
+      "last": "2026-12-09T22:52:27Z"
+    },
+    "epikraaviolations.com": {
+      "file": "epikraaviolations.com.json",
+      "versions": 1168,
+      "hash_changes": 1164,
+      "hash_failures": 0,
+      "first": "2026-04-12T12:33:47-04:00",
+      "last": "2026-12-09T22:52:27Z"
+    },
+    "epikroidsarefake.org": {
+      "file": "epikroidsarefake.org.json",
+      "versions": 1168,
+      "hash_changes": 1162,
+      "hash_failures": 0,
+      "first": "2026-04-12T12:33:47-04:00",
+      "last": "2026-12-09T22:52:27Z"
+    },
+    "masterbucks.com": {
+      "file": "masterbucks.com.json",
+      "versions": 1168,
+      "hash_changes": 1163,
+      "hash_failures": 0,
+      "first": "2026-04-12T12:33:47-04:00",
+      "last": "2026-12-09T22:52:27Z"
     },
     "forensicexam.info": {
       "file": "forensicexam.info.json",
-      "versions": 833,
+      "versions": 834,
       "hash_changes": 477,
       "hash_failures": 0,
       "first": "2026-06-12T18:56:22Z",
-      "last": "2026-12-09T04:25:28Z"
+      "last": "2026-12-09T22:52:27Z"
     }
   }
 }
