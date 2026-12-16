@@ -65,7 +65,6 @@ jobs:
           file_pattern: 'ledger.json last_run.json reports snapshots logs/latest.log'
           # Force add if hidden by .gitignore
           add_options: '--force'
-          push_options: '--force'
           skip_dirty_check: false
           # Explicitly provide the token for push permissions
           repository: .
