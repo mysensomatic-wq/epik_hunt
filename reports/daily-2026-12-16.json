@@ -1,10 +1,10 @@
 {
   "run_meta": {
     "date": "2026-12-16",
-    "started_at": "2026-12-16T13:42:05.498Z",
+    "started_at": "2026-12-16T20:29:23.474Z",
     "rotation": {
       "rotated": false,
-      "size_mb": 27.988,
+      "size_mb": 28.165,
       "archive_path": null
     },
     "domains_queried": 5,
@@ -26,7 +26,7 @@
       "diff": {
         "updated": {
           "before": "2026-12-15T17:17:15Z",
-          "after": "2026-12-16T13:42:00Z"
+          "after": "2026-12-16T20:29:15Z"
         },
         "site_final_url": {
           "before": "http://www.registrar-transfers.com/en_US/whois-suspension-register.jsp",
@@ -44,12 +44,27 @@
       "changed": true,
       "first_seen": false,
       "fields_changed": [
+        "site_platform",
+        "site_status",
+        "site_title",
         "updated"
       ],
       "diff": {
         "updated": {
           "before": "2026-12-15T17:18:05.877Z",
-          "after": "2026-12-16T13:42:48.091Z"
+          "after": "2026-12-16T20:30:05.849Z"
+        },
+        "site_status": {
+          "before": 200,
+          "after": 403
+        },
+        "site_title": {
+          "before": "epikroidsarefake.org - contact with domain owner | Epik.com",
+          "after": "403 Forbidden"
+        },
+        "site_platform": {
+          "before": "epik-parking",
+          "after": null
         }
       }
     },
@@ -62,6 +77,9 @@
         "abuse_phone",
         "rdap_build",
         "rdap_server",
+        "site_platform",
+        "site_status",
+        "site_title",
         "status",
         "updated"
       ],
@@ -84,11 +102,23 @@
         },
         "updated": {
           "before": "2026-03-16t13:38:11z",
-          "after": "2026-12-16T13:43:00Z"
+          "after": "2026-12-16T20:30:15Z"
         },
         "abuse_phone": {
           "before": "+1.7373015923",
           "after": "+17373015923"
+        },
+        "site_status": {
+          "before": 200,
+          "after": 403
+        },
+        "site_title": {
+          "before": "epikraaviolations.com - contact with domain owner | Epik.com",
+          "after": "403 Forbidden"
+        },
+        "site_platform": {
+          "before": "epik-parking",
+          "after": null
         }
       }
     },
@@ -119,7 +149,7 @@
           "ns2.dynadot.com"
         ],
         "created": "2016-03-18T21:40:46Z",
-        "updated": "2026-12-16T13:42:00Z",
+        "updated": "2026-12-16T20:29:15Z",
         "expires": "2028-03-18T21:40:46Z",
         "registrant_org": "Super Privacy Service LTD c/o Dynadot",
         "registrant_country": "US",
@@ -162,7 +192,7 @@
             "ns2.dynadot.com"
           ],
           "created": "2016-03-18T21:40:46Z",
-          "updated": "2026-12-16T13:42:00Z",
+          "updated": "2026-12-16T20:29:15Z",
           "expires": "2028-03-18T21:40:46Z",
           "registrant_org": null,
           "registrant_country": null,
@@ -193,12 +223,12 @@
             "epik": {
               "url": "https://rdap.epik.com/domain/cryptoweed.com",
               "http_status": 404,
-              "fetched_at": "2026-12-16T13:42:12.813Z"
+              "fetched_at": "2026-12-16T20:29:30.872Z"
             },
             "dynadot": {
               "url": "https://rdap.dynadot.com/domain/cryptoweed.com",
               "http_status": 200,
-              "fetched_at": "2026-12-16T13:42:14.751Z",
+              "fetched_at": "2026-12-16T20:29:32.860Z",
               "registrar": "DYNADOT LLC",
               "iana_id": "472",
               "updated": "2026-12-16T04:25:03Z",
@@ -217,7 +247,7 @@
         "site_platform": null,
         "marketplace_listed": []
       },
-      "queried_at": "2026-12-16T13:42:05.510Z"
+      "queried_at": "2026-12-16T20:29:23.489Z"
     },
     "epikroidsarefake.org": {
       "parsed": {
@@ -234,7 +264,7 @@
           "ns4.epik.com"
         ],
         "created": "2026-03-05T18:56:05.831Z",
-        "updated": "2026-12-16T13:42:48.091Z",
+        "updated": "2026-12-16T20:30:05.849Z",
         "expires": "2027-03-05T18:56:05.831Z",
         "registrant_org": "Anonymize LLC",
         "registrant_country": "US",
@@ -252,7 +282,7 @@
           ],
           "nameservers": [],
           "created": "2026-03-05T18:56:05Z",
-          "updated": "2026-12-16T13:42:00Z",
+          "updated": "2026-12-16T20:30:00Z",
           "expires": "2027-03-05T18:56:05Z",
           "registrant_org": "Anonymize LLC",
           "registrant_country": "US",
@@ -274,7 +304,7 @@
             "ns4.epik.com"
           ],
           "created": "2026-03-05T18:56:05.831Z",
-          "updated": "2026-12-16T13:42:48.091Z",
+          "updated": "2026-12-16T20:30:05.849Z",
           "expires": "2027-03-05T18:56:05.831Z",
           "registrant_org": null,
           "registrant_country": null,
@@ -293,10 +323,10 @@
             "epik": {
               "url": "https://rdap.epik.com/domain/epikroidsarefake.org",
               "http_status": 200,
-              "fetched_at": "2026-12-16T13:42:50.958Z",
+              "fetched_at": "2026-12-16T20:30:08.853Z",
               "registrar": "Epik LLC",
               "iana_id": "617",
-              "updated": "2026-12-16T13:42:00Z",
+              "updated": "2026-12-16T20:30:00Z",
               "expires": "2027-03-05T18:56:05Z",
               "status": [
                 "clientTransferProhibited"
@@ -305,19 +335,19 @@
             "dynadot": {
               "url": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
               "http_status": 404,
-              "fetched_at": "2026-12-16T13:42:52.530Z"
+              "fetched_at": "2026-12-16T20:30:10.544Z"
             }
           }
         },
         "site_final_url": "https://epikroidsarefake.org/",
-        "site_status": 200,
-        "site_title": "epikroidsarefake.org - contact with domain owner | Epik.com",
+        "site_status": 403,
+        "site_title": "403 Forbidden",
         "site_sale_signals": [],
         "site_disabled": null,
-        "site_platform": "epik-parking",
+        "site_platform": null,
         "marketplace_listed": []
       },
-      "queried_at": "2026-12-16T13:42:44.262Z"
+      "queried_at": "2026-12-16T20:30:02.142Z"
     },
     "epikraaviolations.com": {
       "parsed": {
@@ -334,7 +364,7 @@
           "ns4.epik.com"
         ],
         "created": "2026-03-16T13:38:10Z",
-        "updated": "2026-12-16T13:43:00Z",
+        "updated": "2026-12-16T20:30:15Z",
         "expires": "2027-03-16T13:38:10Z",
         "registrant_org": "Anonymize LLC",
         "registrant_country": "US",
@@ -352,7 +382,7 @@
           ],
           "nameservers": [],
           "created": "2026-03-16T13:38:10Z",
-          "updated": "2026-12-16T13:43:00Z",
+          "updated": "2026-12-16T20:30:00Z",
           "expires": "2027-03-16T13:38:10Z",
           "registrant_org": "Anonymize LLC",
           "registrant_country": "US",
@@ -374,7 +404,7 @@
             "ns4.epik.com"
           ],
           "created": "2026-03-16T13:38:10Z",
-          "updated": "2026-12-16T13:43:00Z",
+          "updated": "2026-12-16T20:30:15Z",
           "expires": "2027-03-16T13:38:10Z",
           "registrant_org": null,
           "registrant_country": null,
@@ -393,10 +423,10 @@
             "epik": {
               "url": "https://rdap.epik.com/domain/epikraaviolations.com",
               "http_status": 200,
-              "fetched_at": "2026-12-16T13:43:08.654Z",
+              "fetched_at": "2026-12-16T20:30:26.788Z",
               "registrar": "Epik LLC",
               "iana_id": "617",
-              "updated": "2026-12-16T13:43:00Z",
+              "updated": "2026-12-16T20:30:00Z",
               "expires": "2027-03-16T13:38:10Z",
               "status": [
                 "clientTransferProhibited"
@@ -405,19 +435,19 @@
             "dynadot": {
               "url": "https://rdap.dynadot.com/domain/epikraaviolations.com",
               "http_status": 404,
-              "fetched_at": "2026-12-16T13:43:10.331Z"
+              "fetched_at": "2026-12-16T20:30:28.410Z"
             }
           }
         },
         "site_final_url": "https://epikraaviolations.com/",
-        "site_status": 200,
-        "site_title": "epikraaviolations.com - contact with domain owner | Epik.com",
+        "site_status": 403,
+        "site_title": "403 Forbidden",
         "site_sale_signals": [],
         "site_disabled": null,
-        "site_platform": "epik-parking",
+        "site_platform": null,
         "marketplace_listed": []
       },
-      "queried_at": "2026-12-16T13:43:02.061Z"
+      "queried_at": "2026-12-16T20:30:19.740Z"
     },
     "masterbucks.com": {
       "parsed": {
@@ -452,10 +482,10 @@
             "epik": {
               "url": "https://rdap.epik.com/domain/masterbucks.com",
               "http_status": 200,
-              "fetched_at": "2026-12-16T13:43:54.303Z",
+              "fetched_at": "2026-12-16T20:31:12.900Z",
               "registrar": "Epik LLC",
               "iana_id": "617",
-              "updated": "2026-12-16T13:43:00Z",
+              "updated": "2026-12-16T20:31:00Z",
               "expires": "2027-10-21T18:53:43Z",
               "status": [
                 "clientTransferProhibited"
@@ -464,7 +494,7 @@
             "dynadot": {
               "url": "https://rdap.dynadot.com/domain/masterbucks.com",
               "http_status": 404,
-              "fetched_at": "2026-12-16T13:43:56.259Z"
+              "fetched_at": "2026-12-16T20:31:14.522Z"
             }
           }
         },
@@ -476,7 +506,7 @@
         "site_platform": null,
         "marketplace_listed": []
       },
-      "queried_at": "2026-12-16T13:43:19.792Z"
+      "queried_at": "2026-12-16T20:30:38.106Z"
     },
     "forensicexam.info": {
       "parsed": {
@@ -507,13 +537,13 @@
           "watched_rdap": {
             "epik": {
               "url": "https://rdap.epik.com/domain/forensicexam.info",
-              "http_status": 503,
-              "fetched_at": "2026-12-16T13:44:09.378Z"
+              "http_status": 404,
+              "fetched_at": "2026-12-16T20:31:28.055Z"
             },
             "dynadot": {
               "url": "https://rdap.dynadot.com/domain/forensicexam.info",
               "http_status": 404,
-              "fetched_at": "2026-12-16T13:44:10.867Z"
+              "fetched_at": "2026-12-16T20:31:29.778Z"
             }
           }
         },
@@ -525,7 +555,7 @@
         "site_platform": null,
         "marketplace_listed": []
       },
-      "queried_at": "2026-12-16T13:44:05.202Z"
+      "queried_at": "2026-12-16T20:31:23.770Z"
     }
   }
 }

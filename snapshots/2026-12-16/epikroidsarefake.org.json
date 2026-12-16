@@ -1,9 +1,9 @@
 {
   "domain": "epikroidsarefake.org",
   "date": "2026-12-16",
-  "queried_at": "2026-12-16T13:42:44.262Z",
+  "queried_at": "2026-12-16T20:30:02.142Z",
   "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
-  "fields_hash": "ef7e4e9bed3d498f73ed45298ec5b08de130bb01de8b44290144bad2f46b4fcf",
+  "fields_hash": "a3344544cde24645c889178718306ccf4004594cb948be7a440192fd24c95c95",
   "parsed": {
     "domain": "epikroidsarefake.org",
     "registrar": "Epik LLC",
@@ -18,7 +18,7 @@
       "ns4.epik.com"
     ],
     "created": "2026-03-05T18:56:05.831Z",
-    "updated": "2026-12-16T13:42:48.091Z",
+    "updated": "2026-12-16T20:30:05.849Z",
     "expires": "2027-03-05T18:56:05.831Z",
     "registrant_org": "Anonymize LLC",
     "registrant_country": "US",
@@ -36,7 +36,7 @@
       ],
       "nameservers": [],
       "created": "2026-03-05T18:56:05Z",
-      "updated": "2026-12-16T13:42:00Z",
+      "updated": "2026-12-16T20:30:00Z",
       "expires": "2027-03-05T18:56:05Z",
       "registrant_org": "Anonymize LLC",
       "registrant_country": "US",
@@ -58,7 +58,7 @@
         "ns4.epik.com"
       ],
       "created": "2026-03-05T18:56:05.831Z",
-      "updated": "2026-12-16T13:42:48.091Z",
+      "updated": "2026-12-16T20:30:05.849Z",
       "expires": "2027-03-05T18:56:05.831Z",
       "registrant_org": null,
       "registrant_country": null,
@@ -77,10 +77,10 @@
         "epik": {
           "url": "https://rdap.epik.com/domain/epikroidsarefake.org",
           "http_status": 200,
-          "fetched_at": "2026-12-16T13:42:50.958Z",
+          "fetched_at": "2026-12-16T20:30:08.853Z",
           "registrar": "Epik LLC",
           "iana_id": "617",
-          "updated": "2026-12-16T13:42:00Z",
+          "updated": "2026-12-16T20:30:00Z",
           "expires": "2027-03-05T18:56:05Z",
           "status": [
             "clientTransferProhibited"
@@ -89,16 +89,16 @@
         "dynadot": {
           "url": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
           "http_status": 404,
-          "fetched_at": "2026-12-16T13:42:52.530Z"
+          "fetched_at": "2026-12-16T20:30:10.544Z"
         }
       }
     },
     "site_final_url": "https://epikroidsarefake.org/",
-    "site_status": 200,
-    "site_title": "epikroidsarefake.org - contact with domain owner | Epik.com",
+    "site_status": 403,
+    "site_title": "403 Forbidden",
     "site_sale_signals": [],
     "site_disabled": null,
-    "site_platform": "epik-parking",
+    "site_platform": null,
     "marketplace_listed": []
   },
   "raw": {
@@ -218,7 +218,7 @@
         },
         {
           "eventAction": "last update of RDAP database",
-          "eventDate": "2026-12-16T13:42:48.091Z"
+          "eventDate": "2026-12-16T20:30:05.849Z"
         }
       ],
       "entities": [
@@ -688,7 +688,7 @@
         },
         {
           "eventAction": "last update of RDAP database",
-          "eventDate": "2026-12-16T13:42:00Z"
+          "eventDate": "2026-12-16T20:30:00Z"
         }
       ],
       "status": [
@@ -814,7 +814,7 @@
       "epik": {
         "url": "https://rdap.epik.com/domain/epikroidsarefake.org",
         "status": 200,
-        "fetched_at": "2026-12-16T13:42:50.958Z",
+        "fetched_at": "2026-12-16T20:30:08.853Z",
         "body": {
           "objectClassName": "domain",
           "ldhName": "epikroidsarefake.org",
@@ -1182,7 +1182,7 @@
             },
             {
               "eventAction": "last update of RDAP database",
-              "eventDate": "2026-12-16T13:42:00Z"
+              "eventDate": "2026-12-16T20:30:00Z"
             }
           ],
           "status": [
@@ -1306,7 +1306,7 @@
       "dynadot": {
         "url": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
         "status": 404,
-        "fetched_at": "2026-12-16T13:42:52.530Z",
+        "fetched_at": "2026-12-16T20:30:10.544Z",
         "body": {
           "rdapConformance": [
             "rdap_level_0",
@@ -1367,7 +1367,7 @@
       }
     },
     "web": {
-      "captured_at": "2026-12-16T13:42:52.721Z",
+      "captured_at": "2026-12-16T20:30:10.646Z",
       "dns": {
         "a": [
           "209.196.146.115"
@@ -1390,40 +1390,40 @@
           },
           {
             "url": "https://epikroidsarefake.org/",
-            "status": 200,
+            "status": 403,
             "location": null,
             "server": "nginx/1.22.1",
             "error": null
           }
         ],
         "final_url": "https://epikroidsarefake.org/",
-        "final_status": 200,
+        "final_status": 403,
         "final_error": null,
-        "content_type": "text/html; charset=UTF-8",
-        "title": "epikroidsarefake.org - contact with domain owner | Epik.com",
-        "body_sha256": "e5e4d2e3095fce466f2c4e836f6de95bc4badf5cbe9450475feb9228b3ca8402",
-        "body_length": 11703,
-        "text_excerpt": "epikroidsarefake.org - contact with domain owner | Epik.com epikroidsarefake.org The domain name is parked using the Epik parking platform. Contact Domain Owner For more information about this domain Contact Owner Why purchase this domain with Epik? Secure & Instant Domain Delivery The domain you are buying is delivered upon purchase. Buyer Protection Program Buy with confidence. Your purchase is secured by Epik. All-inclusive. No-nonsense Free WHOIS privacy, free forwarding, 24/7 Support are all standard. We accept Share it Facebook Twitter LinkedIn Currency: Language: English Spanish Portuguese French German Chinese Russian Tagalog Thai Italian Turkey Epik &reg; is a registered trademark of Epik LLC . Copyright &copy; 2026 by Epik LLC. All rights reserved. Whois Privacy services provided by Anonymize.com"
+        "content_type": "text/html",
+        "title": "403 Forbidden",
+        "body_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+        "body_length": 146,
+        "text_excerpt": "403 Forbidden 403 Forbidden nginx"
       },
       "https": {
         "start_url": "https://epikroidsarefake.org/",
         "hops": [
           {
             "url": "https://epikroidsarefake.org/",
-            "status": 200,
+            "status": 403,
             "location": null,
             "server": "nginx/1.22.1",
             "error": null
           }
         ],
         "final_url": "https://epikroidsarefake.org/",
-        "final_status": 200,
+        "final_status": 403,
         "final_error": null,
-        "content_type": "text/html; charset=UTF-8",
-        "title": "epikroidsarefake.org - contact with domain owner | Epik.com",
-        "body_sha256": "e5e4d2e3095fce466f2c4e836f6de95bc4badf5cbe9450475feb9228b3ca8402",
-        "body_length": 11703,
-        "text_excerpt": "epikroidsarefake.org - contact with domain owner | Epik.com epikroidsarefake.org The domain name is parked using the Epik parking platform. Contact Domain Owner For more information about this domain Contact Owner Why purchase this domain with Epik? Secure & Instant Domain Delivery The domain you are buying is delivered upon purchase. Buyer Protection Program Buy with confidence. Your purchase is secured by Epik. All-inclusive. No-nonsense Free WHOIS privacy, free forwarding, 24/7 Support are all standard. We accept Share it Facebook Twitter LinkedIn Currency: Language: English Spanish Portuguese French German Chinese Russian Tagalog Thai Italian Turkey Epik &reg; is a registered trademark of Epik LLC . Copyright &copy; 2026 by Epik LLC. All rights reserved. Whois Privacy services provided by Anonymize.com"
+        "content_type": "text/html",
+        "title": "403 Forbidden",
+        "body_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+        "body_length": 146,
+        "text_excerpt": "403 Forbidden 403 Forbidden nginx"
       },
       "marketplaces": {
         "afternic": {
@@ -1436,7 +1436,7 @@
           "title": null,
           "body_sha256": "57f5351b99dc9ff2cc5a8a9fd33cd26ec591e2036662d4ea834b0bd320d5e3a3",
           "error": null,
-          "fetched_at": "2026-12-16T13:42:55.848Z"
+          "fetched_at": "2026-12-16T20:30:14.177Z"
         },
         "sedo": {
           "url": "https://sedo.com/search/details/?domain=epikroidsarefake.org",
@@ -1448,7 +1448,7 @@
           "title": "Domain Details Page",
           "body_sha256": "e55b40992ebb65e2dbcb580232fb852c1825dc8570272be3a8d430119acce4a7",
           "error": null,
-          "fetched_at": "2026-12-16T13:42:58.141Z"
+          "fetched_at": "2026-12-16T20:30:15.854Z"
         },
         "atom": {
           "url": "https://www.atom.com/name/epikroidsarefake",
@@ -1458,9 +1458,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "55709af4684125e44eeb9ca29c98049ace3169f05e22a225722bad9a8fd1fe12",
+          "body_sha256": "c98096d724f53bca6b331b2eb63fe0d4c88f25bc4432169e517d6271a3dffe7e",
           "error": null,
-          "fetched_at": "2026-12-16T13:42:59.380Z"
+          "fetched_at": "2026-12-16T20:30:17.096Z"
         },
         "dynadot_market": {
           "url": "https://www.dynadot.com/market/user-listings/epikroidsarefake.org",
@@ -1472,7 +1472,7 @@
           "title": null,
           "body_sha256": "e9080b56cd3d6948aa8339d561ba5101f8c5288a5fb757551ee293b84206b654",
           "error": null,
-          "fetched_at": "2026-12-16T13:43:00.787Z"
+          "fetched_at": "2026-12-16T20:30:18.487Z"
         },
         "namecheap_market": {
           "url": "https://www.namecheap.com/market/buynow/epikroidsarefake.org/",
@@ -1482,9 +1482,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "de45f7690c2a550e5c98373e52313d7bb784206909deed4c285833d3f8202326",
+          "body_sha256": "93eb8d02c7f5e8ef62edb8ca44b0baf5a7574ad8cf90f97d687eae38e199fb8a",
           "error": null,
-          "fetched_at": "2026-12-16T13:43:02.060Z"
+          "fetched_at": "2026-12-16T20:30:19.738Z"
         }
       }
     }
