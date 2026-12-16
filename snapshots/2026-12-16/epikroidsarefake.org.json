@@ -1,0 +1,748 @@
+{
+  "domain": "epikroidsarefake.org",
+  "date": "2026-12-16",
+  "queried_at": "2026-12-16T09:00:45.404Z",
+  "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
+  "fields_hash": "348d4684fbb5dc948a2cebfadcb6c6f660e56b95e212102ec74a22ef7cf61d2b",
+  "parsed": {
+    "domain": "epikroidsarefake.org",
+    "registrar": null,
+    "registrar_iana_id": null,
+    "rdap_server": null,
+    "rdap_build": null,
+    "status": [],
+    "nameservers": [],
+    "created": null,
+    "updated": null,
+    "expires": null,
+    "registrant_org": null,
+    "registrant_country": null,
+    "dnssec": null,
+    "roid": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "anomalies": {
+      "status": "Domain has no status codes reported"
+    },
+    "cross_registrar": {
+      "registry_registrar": null,
+      "registry_iana_id": null,
+      "registrar_whois_server": "whois.epik.com",
+      "epik_whois": null,
+      "watched_rdap": {
+        "epik": {
+          "url": "https://rdap.epik.com/domain/epikroidsarefake.org",
+          "http_status": 200,
+          "fetched_at": "2026-12-16T09:01:19.709Z",
+          "registrar": "Epik LLC",
+          "iana_id": "617",
+          "updated": "2026-12-16T09:01:00Z",
+          "expires": "2027-03-05T18:56:05Z",
+          "status": [
+            "clientTransferProhibited"
+          ]
+        },
+        "dynadot": {
+          "url": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
+          "http_status": 404,
+          "fetched_at": "2026-12-16T09:01:21.443Z"
+        }
+      }
+    },
+    "site_final_url": "https://epikroidsarefake.org/",
+    "site_status": 200,
+    "site_title": "epikroidsarefake.org - contact with domain owner | Epik.com",
+    "site_sale_signals": [],
+    "site_disabled": null,
+    "site_platform": "epik-parking",
+    "marketplace_listed": []
+  },
+  "raw": {
+    "registrar": "NOT FOUND\n",
+    "tld": "NOT FOUND\n",
+    "tld_rdap": {
+      "error": "RDAP fetch failed: The user aborted a request."
+    },
+    "registrar_rdap": null,
+    "registrar_whois_server": "whois.epik.com",
+    "epik_whois": null,
+    "watched_rdap": {
+      "epik": {
+        "url": "https://rdap.epik.com/domain/epikroidsarefake.org",
+        "status": 200,
+        "fetched_at": "2026-12-16T09:01:19.709Z",
+        "body": {
+          "objectClassName": "domain",
+          "ldhName": "epikroidsarefake.org",
+          "lang": "en",
+          "secureDNS": {
+            "delegationSigned": false
+          },
+          "links": [
+            {
+              "value": "https://rdap.epik.com/domain/epikroidsarefake.org",
+              "rel": "self",
+              "href": "https://rdap.epik.com/domain/epikroidsarefake.org",
+              "type": "application/rdap+json"
+            }
+          ],
+          "entities": [
+            {
+              "objectClassName": "entity",
+              "handle": "REG_681F1CA574335BBA-VRSN",
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "org"
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Privacy Administrator"
+                  ],
+                  [
+                    "org",
+                    {
+                      "type": "work"
+                    },
+                    "text",
+                    "Anonymize LLC"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "cc": "US"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "30 N Gould St STE E",
+                      "Sheridan",
+                      "WY",
+                      "82801",
+                      ""
+                    ]
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": "voice"
+                    },
+                    "uri",
+                    "tel:+1.7373015923"
+                  ],
+                  [
+                    "contact-uri",
+                    {},
+                    "uri",
+                    "https://www.epik.com/contact-domain-owner/?domainName=epikroidsarefake.org"
+                  ]
+                ]
+              ],
+              "roles": [
+                "registrant"
+              ],
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2026-08-12T03:25:43Z"
+                }
+              ]
+            },
+            {
+              "objectClassName": "entity",
+              "handle": "ADM_FF9ECCC3795CAAE7-VRSN",
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "org"
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Privacy Administrator"
+                  ],
+                  [
+                    "org",
+                    {
+                      "type": "work"
+                    },
+                    "text",
+                    "Anonymize LLC"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "cc": "US"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "30 N Gould St STE E",
+                      "Sheridan",
+                      "WY",
+                      "82801",
+                      ""
+                    ]
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": "voice"
+                    },
+                    "uri",
+                    "tel:+1.7373015923"
+                  ],
+                  [
+                    "contact-uri",
+                    {},
+                    "uri",
+                    "https://www.epik.com/contact-domain-owner/?domainName=epikroidsarefake.org"
+                  ]
+                ]
+              ],
+              "roles": [
+                "administrative"
+              ],
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2026-08-12T03:25:43Z"
+                }
+              ]
+            },
+            {
+              "objectClassName": "entity",
+              "handle": "TEC_A0BB58F1FBB7E046-VRSN",
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "org"
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Privacy Administrator"
+                  ],
+                  [
+                    "org",
+                    {
+                      "type": "work"
+                    },
+                    "text",
+                    "Anonymize LLC"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "cc": "US"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "30 N Gould St STE E",
+                      "Sheridan",
+                      "WY",
+                      "82801",
+                      ""
+                    ]
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": "voice"
+                    },
+                    "uri",
+                    "tel:+1.7373015923"
+                  ],
+                  [
+                    "contact-uri",
+                    {},
+                    "uri",
+                    "https://www.epik.com/contact-domain-owner/?domainName=epikroidsarefake.org"
+                  ]
+                ]
+              ],
+              "roles": [
+                "technical"
+              ],
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2026-08-12T03:25:43Z"
+                }
+              ]
+            },
+            {
+              "objectClassName": "entity",
+              "handle": "617",
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "org"
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Epik LLC"
+                  ],
+                  [
+                    "org",
+                    {},
+                    "text",
+                    "Epik LLC"
+                  ],
+                  [
+                    "contact-uri",
+                    {},
+                    "uri",
+                    "https://www.epik.com/contact"
+                  ]
+                ]
+              ],
+              "roles": [
+                "registrar"
+              ],
+              "publicIds": [
+                {
+                  "type": "IANA Registrar ID",
+                  "identifier": "617"
+                }
+              ],
+              "entities": [
+                {
+                  "objectClassName": "entity",
+                  "vcardArray": [
+                    "vcard",
+                    [
+                      [
+                        "version",
+                        {},
+                        "text",
+                        "4.0"
+                      ],
+                      [
+                        "kind",
+                        {},
+                        "text",
+                        "org"
+                      ],
+                      [
+                        "fn",
+                        {},
+                        "text",
+                        "Epik LLC"
+                      ],
+                      [
+                        "email",
+                        {
+                          "type": "work"
+                        },
+                        "text",
+                        "abuse@epik.com"
+                      ],
+                      [
+                        "tel",
+                        {
+                          "type": "voice"
+                        },
+                        "uri",
+                        "tel:+17373015923"
+                      ]
+                    ]
+                  ],
+                  "roles": [
+                    "abuse"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "value": "https://rdap-whois.epik.com/",
+                  "rel": "about",
+                  "href": "https://www.epik.com",
+                  "type": "text/html"
+                },
+                {
+                  "value": "https://rdap.epik.com/help/terms",
+                  "rel": "terms-of-service",
+                  "href": "https://rdap.epik.com/help/terms",
+                  "type": "text/html"
+                }
+              ]
+            }
+          ],
+          "events": [
+            {
+              "eventAction": "registration",
+              "eventDate": "2026-03-05T18:56:05Z"
+            },
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-08-12T03:25:43Z"
+            },
+            {
+              "eventAction": "expiration",
+              "eventDate": "2027-03-05T18:56:05Z"
+            },
+            {
+              "eventAction": "registrar expiration",
+              "eventDate": "2027-03-05T18:56:05Z"
+            },
+            {
+              "eventAction": "last update of RDAP database",
+              "eventDate": "2026-12-16T09:01:00Z"
+            }
+          ],
+          "status": [
+            "client transfer prohibited"
+          ],
+          "notices": [
+            {
+              "title": "Server Information",
+              "description": [
+                "RDAP Server Version: 1.3.1-32b15f80e44f",
+                "Build: 32b15f80e44f81456bd8442aecfd4e62ef836594 (2026-12-15T09:07:59Z)",
+                "Environment: production"
+              ]
+            },
+            {
+              "title": "Terms of Service",
+              "description": [
+                "Service subject to Terms of Service."
+              ],
+              "links": [
+                {
+                  "value": "https://rdap.epik.com/domain/epikroidsarefake.org",
+                  "rel": "terms-of-service",
+                  "href": "https://www.epik.com/tos",
+                  "type": "text/html"
+                },
+                {
+                  "value": "https://rdap.epik.com/domain/epikroidsarefake.org",
+                  "rel": "terms-of-service",
+                  "href": "https://rdap.epik.com/help/terms",
+                  "type": "text/html"
+                }
+              ]
+            },
+            {
+              "title": "Status Codes",
+              "description": [
+                "For more information on domain status codes, please visit https://icann.org/epp"
+              ],
+              "links": [
+                {
+                  "value": "https://rdap.epik.com/domain/epikroidsarefake.org",
+                  "rel": "glossary",
+                  "href": "https://icann.org/epp",
+                  "type": "text/html"
+                }
+              ]
+            },
+            {
+              "title": "RDDS Inaccuracy Complaint Form",
+              "description": [
+                "URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf"
+              ],
+              "links": [
+                {
+                  "value": "https://rdap.epik.com/domain/epikroidsarefake.org",
+                  "rel": "help",
+                  "href": "https://icann.org/wicf",
+                  "type": "text/html"
+                }
+              ]
+            }
+          ],
+          "rdapConformance": [
+            "rdap_level_0",
+            "icann_rdap_response_profile_1",
+            "icann_rdap_technical_implementation_guide_1",
+            "redacted"
+          ],
+          "redacted": [
+            {
+              "name": {
+                "type": "Registrant Email"
+              },
+              "prePath": "$.entities[?(@.roles[0]=='registrant')].vcardArray[1][?(@[0]=='email')]",
+              "replacementPath": "$.entities[?(@.roles[0]=='registrant')].vcardArray[1][?(@[0]=='contact-uri')]",
+              "pathLang": "jsonpath",
+              "method": "replacementValue",
+              "reason": {
+                "description": "Server policy"
+              }
+            },
+            {
+              "name": {
+                "type": "Admin Email"
+              },
+              "prePath": "$.entities[?(@.roles[0]=='administrative')].vcardArray[1][?(@[0]=='email')]",
+              "replacementPath": "$.entities[?(@.roles[0]=='administrative')].vcardArray[1][?(@[0]=='contact-uri')]",
+              "pathLang": "jsonpath",
+              "method": "replacementValue",
+              "reason": {
+                "description": "Server policy"
+              }
+            },
+            {
+              "name": {
+                "type": "Tech Email"
+              },
+              "prePath": "$.entities[?(@.roles[0]=='technical')].vcardArray[1][?(@[0]=='email')]",
+              "replacementPath": "$.entities[?(@.roles[0]=='technical')].vcardArray[1][?(@[0]=='contact-uri')]",
+              "pathLang": "jsonpath",
+              "method": "replacementValue",
+              "reason": {
+                "description": "Server policy"
+              }
+            },
+            {
+              "name": {
+                "type": "Registry Domain ID"
+              },
+              "prePath": "$.handle",
+              "pathLang": "jsonpath",
+              "method": "removal",
+              "reason": {
+                "description": "Server policy"
+              }
+            }
+          ]
+        }
+      },
+      "dynadot": {
+        "url": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
+        "status": 404,
+        "fetched_at": "2026-12-16T09:01:21.443Z",
+        "body": {
+          "rdapConformance": [
+            "rdap_level_0",
+            "icann_rdap_response_profile_1",
+            "icann_rdap_technical_implementation_guide_1",
+            "redacted"
+          ],
+          "notices": [
+            {
+              "title": "Status Codes",
+              "description": [
+                "For more information on domain status codes, please visit https://icann.org/epp"
+              ],
+              "links": [
+                {
+                  "rel": "glossary",
+                  "value": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
+                  "href": "https://icann.org/epp",
+                  "type": "text/html"
+                }
+              ]
+            },
+            {
+              "title": "RDDS Inaccuracy Complaint Form",
+              "description": [
+                "URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf"
+              ],
+              "links": [
+                {
+                  "rel": "help",
+                  "value": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
+                  "href": "https://icann.org/wicf",
+                  "type": "text/html"
+                }
+              ]
+            },
+            {
+              "title": "Terms of Service",
+              "description": [
+                "URL of the Dynadot terms of service: https://www.dynadot.com/registration_agreement.html"
+              ],
+              "links": [
+                {
+                  "rel": "terms-of-service",
+                  "value": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
+                  "href": "https://www.dynadot.com/registration_agreement.html",
+                  "type": "text/html"
+                }
+              ]
+            }
+          ],
+          "errorCode": 404,
+          "title": "Error in processing the request",
+          "description": [
+            "Not found"
+          ]
+        }
+      }
+    },
+    "web": {
+      "captured_at": "2026-12-16T09:01:21.653Z",
+      "dns": {
+        "a": [
+          "209.196.146.115"
+        ],
+        "ns": [
+          "ns3.epik.com",
+          "ns4.epik.com"
+        ],
+        "errors": []
+      },
+      "http": {
+        "start_url": "http://epikroidsarefake.org/",
+        "hops": [
+          {
+            "url": "http://epikroidsarefake.org/",
+            "status": 301,
+            "location": "https://epikroidsarefake.org/",
+            "server": "nginx/1.22.1",
+            "error": null
+          },
+          {
+            "url": "https://epikroidsarefake.org/",
+            "status": 200,
+            "location": null,
+            "server": "nginx/1.22.1",
+            "error": null
+          }
+        ],
+        "final_url": "https://epikroidsarefake.org/",
+        "final_status": 200,
+        "final_error": null,
+        "content_type": "text/html; charset=UTF-8",
+        "title": "epikroidsarefake.org - contact with domain owner | Epik.com",
+        "body_sha256": "e5e4d2e3095fce466f2c4e836f6de95bc4badf5cbe9450475feb9228b3ca8402",
+        "body_length": 11703,
+        "text_excerpt": "epikroidsarefake.org - contact with domain owner | Epik.com epikroidsarefake.org The domain name is parked using the Epik parking platform. Contact Domain Owner For more information about this domain Contact Owner Why purchase this domain with Epik? Secure & Instant Domain Delivery The domain you are buying is delivered upon purchase. Buyer Protection Program Buy with confidence. Your purchase is secured by Epik. All-inclusive. No-nonsense Free WHOIS privacy, free forwarding, 24/7 Support are all standard. We accept Share it Facebook Twitter LinkedIn Currency: Language: English Spanish Portuguese French German Chinese Russian Tagalog Thai Italian Turkey Epik &reg; is a registered trademark of Epik LLC . Copyright &copy; 2026 by Epik LLC. All rights reserved. Whois Privacy services provided by Anonymize.com"
+      },
+      "https": {
+        "start_url": "https://epikroidsarefake.org/",
+        "hops": [
+          {
+            "url": "https://epikroidsarefake.org/",
+            "status": 200,
+            "location": null,
+            "server": "nginx/1.22.1",
+            "error": null
+          }
+        ],
+        "final_url": "https://epikroidsarefake.org/",
+        "final_status": 200,
+        "final_error": null,
+        "content_type": "text/html; charset=UTF-8",
+        "title": "epikroidsarefake.org - contact with domain owner | Epik.com",
+        "body_sha256": "e5e4d2e3095fce466f2c4e836f6de95bc4badf5cbe9450475feb9228b3ca8402",
+        "body_length": 11703,
+        "text_excerpt": "epikroidsarefake.org - contact with domain owner | Epik.com epikroidsarefake.org The domain name is parked using the Epik parking platform. Contact Domain Owner For more information about this domain Contact Owner Why purchase this domain with Epik? Secure & Instant Domain Delivery The domain you are buying is delivered upon purchase. Buyer Protection Program Buy with confidence. Your purchase is secured by Epik. All-inclusive. No-nonsense Free WHOIS privacy, free forwarding, 24/7 Support are all standard. We accept Share it Facebook Twitter LinkedIn Currency: Language: English Spanish Portuguese French German Chinese Russian Tagalog Thai Italian Turkey Epik &reg; is a registered trademark of Epik LLC . Copyright &copy; 2026 by Epik LLC. All rights reserved. Whois Privacy services provided by Anonymize.com"
+      },
+      "marketplaces": {
+        "afternic": {
+          "url": "https://www.afternic.com/domain/epikroidsarefake.org",
+          "http_status": 307,
+          "location": "https://www.afternic.com/_error",
+          "state": "unknown",
+          "mentions": 0,
+          "blocked": false,
+          "title": null,
+          "body_sha256": "57f5351b99dc9ff2cc5a8a9fd33cd26ec591e2036662d4ea834b0bd320d5e3a3",
+          "error": null,
+          "fetched_at": "2026-12-16T09:01:25.155Z"
+        },
+        "sedo": {
+          "url": "https://sedo.com/search/details/?domain=epikroidsarefake.org",
+          "http_status": 200,
+          "location": null,
+          "state": "unknown",
+          "mentions": 0,
+          "blocked": false,
+          "title": "Domain Details Page",
+          "body_sha256": "e55b40992ebb65e2dbcb580232fb852c1825dc8570272be3a8d430119acce4a7",
+          "error": null,
+          "fetched_at": "2026-12-16T09:01:26.758Z"
+        },
+        "atom": {
+          "url": "https://www.atom.com/name/epikroidsarefake",
+          "http_status": 403,
+          "location": null,
+          "state": "blocked",
+          "mentions": 0,
+          "blocked": true,
+          "title": "Just a moment...",
+          "body_sha256": "05e18f508bb1ef1fd23eec6ef106c4f1eec5a16353177a06d67f81b279cbf4fa",
+          "error": null,
+          "fetched_at": "2026-12-16T09:01:27.992Z"
+        },
+        "dynadot_market": {
+          "url": "https://www.dynadot.com/market/user-listings/epikroidsarefake.org",
+          "http_status": 302,
+          "location": "https://www.dynadot.com/market/user-listings",
+          "state": "unknown",
+          "mentions": 0,
+          "blocked": false,
+          "title": null,
+          "body_sha256": "e9080b56cd3d6948aa8339d561ba5101f8c5288a5fb757551ee293b84206b654",
+          "error": null,
+          "fetched_at": "2026-12-16T09:01:29.397Z"
+        },
+        "namecheap_market": {
+          "url": "https://www.namecheap.com/market/buynow/epikroidsarefake.org/",
+          "http_status": 403,
+          "location": null,
+          "state": "blocked",
+          "mentions": 0,
+          "blocked": true,
+          "title": "Just a moment...",
+          "body_sha256": "086ecf1c96139504fb10df49a342acf8a81a252c835f3f8651b68c8e535e1764",
+          "error": null,
+          "fetched_at": "2026-12-16T09:01:30.643Z"
+        }
+      }
+    }
+  }
+}
