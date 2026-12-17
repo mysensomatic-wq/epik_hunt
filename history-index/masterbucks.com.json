@@ -1,7 +1,7 @@
 {
  "domain": "masterbucks.com",
- "generated_at": "2026-12-17T17:25:05.303Z",
- "head": "c73c5ba239f35290b7f6ffe8539715538ce2f26c",
+ "generated_at": "2026-12-17T23:15:02.895Z",
+ "head": "471f1b68fc0ca20df47df29fdeda1d6ee1141636",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -23968,6 +23968,25 @@
     "registrar",
     "roid",
     "status",
+    "updated"
+   ],
+   "anomalies": [],
+   "first": false
+  },
+  {
+   "commit": "471f1b68fc0ca20df47df29fdeda1d6ee1141636",
+   "committed_at": "2026-12-17T23:14:59Z",
+   "run_id": "50180767764",
+   "path": "snapshots/2026-12-17/masterbucks.com.json",
+   "blob": "b8ba9f7f4ae6843a6d9d60cada0625e6504e4eaf",
+   "date": "2026-12-17",
+   "queried_at": "2026-12-17T23:14:26.188Z",
+   "fields_hash": "5eae24c640656effe52f0c75d577157c48a85c479e228cfe414b3a3ffd947fae",
+   "raw_hash": "d15a47f9b5cb709e444c50ddca8bca0d050f40f7fb40eae35242dc82b0248209",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
     "updated"
    ],
    "anomalies": [],
