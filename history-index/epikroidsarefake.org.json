@@ -1,7 +1,7 @@
 {
  "domain": "epikroidsarefake.org",
- "generated_at": "2026-12-17T10:41:54.563Z",
- "head": "c176ba47d42ab31859747fb4735b25f24d2287a6",
+ "generated_at": "2026-12-17T17:25:05.303Z",
+ "head": "c73c5ba239f35290b7f6ffe8539715538ce2f26c",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -24480,6 +24480,41 @@
    "anomalies": [
     "status"
    ],
+   "first": false
+  },
+  {
+   "commit": "c73c5ba239f35290b7f6ffe8539715538ce2f26c",
+   "committed_at": "2026-12-17T17:25:02Z",
+   "run_id": "50112991037",
+   "path": "snapshots/2026-12-17/epikroidsarefake.org.json",
+   "blob": "c9663161aac7b36406020a9286a29ec4d87492e6",
+   "date": "2026-12-17",
+   "queried_at": "2026-12-17T17:23:55.014Z",
+   "fields_hash": "6488f025dd52589dadf6c0cf796929849b344a816868119b04477823ebd5c674",
+   "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
+    "abuse_email",
+    "abuse_phone",
+    "created",
+    "dnssec",
+    "expires",
+    "nameservers",
+    "rdap_build",
+    "rdap_server",
+    "registrant_country",
+    "registrant_org",
+    "registrar",
+    "registrar_iana_id",
+    "site_platform",
+    "site_status",
+    "site_title",
+    "status",
+    "updated"
+   ],
+   "anomalies": [],
    "first": false
   }
  ]
