@@ -1,7 +1,7 @@
 {
  "domain": "epikroidsarefake.org",
- "generated_at": "2026-12-16T20:31:42.140Z",
- "head": "476fdba9505cbd3b96cedb30e936874eb8aadf77",
+ "generated_at": "2026-12-17T03:44:42.521Z",
+ "head": "4b61dd52214f8e3b6e04cc3d3993edb164d007af",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -24410,6 +24410,28 @@
    "date": "2026-12-16",
    "queried_at": "2026-12-16T20:30:02.142Z",
    "fields_hash": "a3344544cde24645c889178718306ccf4004594cb948be7a440192fd24c95c95",
+   "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
+    "site_platform",
+    "site_status",
+    "site_title",
+    "updated"
+   ],
+   "anomalies": [],
+   "first": false
+  },
+  {
+   "commit": "4b61dd52214f8e3b6e04cc3d3993edb164d007af",
+   "committed_at": "2026-12-17T03:44:39Z",
+   "run_id": "49969720757",
+   "path": "snapshots/2026-12-17/epikroidsarefake.org.json",
+   "blob": "ac88786d38ec9ac36afd208cb256a055a01993d6",
+   "date": "2026-12-17",
+   "queried_at": "2026-12-17T03:43:02.570Z",
+   "fields_hash": "fc469c700a12193f22665665d117507a52c98c21631f467cf8a2842d460da3a5",
    "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
    "fields_hash_ok": true,
    "raw_hash_ok": true,
