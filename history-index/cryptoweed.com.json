@@ -1,7 +1,7 @@
 {
  "domain": "cryptoweed.com",
- "generated_at": "2026-12-19T16:10:19.480Z",
- "head": "4cea1e6650740fd8225b889d7d36280554c7bf13",
+ "generated_at": "2026-12-19T22:40:46.246Z",
+ "head": "b18920e4569a6f01a4c37416d189ccd233cf1faf",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -24940,6 +24940,40 @@
     "site_disabled",
     "stale_sponsorship",
     "status"
+   ],
+   "first": false
+  },
+  {
+   "commit": "b18920e4569a6f01a4c37416d189ccd233cf1faf",
+   "committed_at": "2026-12-19T22:40:43Z",
+   "run_id": "50548821867",
+   "path": "snapshots/2026-12-19/cryptoweed.com.json",
+   "blob": "a6a5fb237022f021b6ca2ef2feb9d2631e995bc5",
+   "date": "2026-12-19",
+   "queried_at": "2026-12-19T22:37:27.397Z",
+   "fields_hash": "edae25caf2fc0e15d0afddf3e56d3697ebdad5f31065f79cb621e9970adf85ff",
+   "raw_hash": "945b9659cf62a8db3082d5a072c142de4569a4088e715a86f52d66f99f29ff31",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
+    "abuse_email",
+    "abuse_phone",
+    "created",
+    "expires",
+    "nameservers",
+    "rdap_server",
+    "registrant_country",
+    "registrant_org",
+    "registrar",
+    "registrar_iana_id",
+    "roid",
+    "status",
+    "updated"
+   ],
+   "anomalies": [
+    "site_disabled",
+    "stale_sponsorship"
    ],
    "first": false
   }
