@@ -1,7 +1,7 @@
 {
  "domain": "epikraaviolations.com",
- "generated_at": "2026-12-19T22:40:46.246Z",
- "head": "b18920e4569a6f01a4c37416d189ccd233cf1faf",
+ "generated_at": "2026-12-20T02:38:29.844Z",
+ "head": "483bac2d62ff9bf5c2338773198cf18daeb3477d",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -24355,6 +24355,37 @@
     "site_platform",
     "site_status",
     "site_title",
+    "status",
+    "updated"
+   ],
+   "anomalies": [],
+   "first": false
+  },
+  {
+   "commit": "483bac2d62ff9bf5c2338773198cf18daeb3477d",
+   "committed_at": "2026-12-20T02:38:26Z",
+   "run_id": "50571189843",
+   "path": "snapshots/2026-12-20/epikraaviolations.com.json",
+   "blob": "3d2d9d0c0b4cdec39c8b1164294c6e8795f16018",
+   "date": "2026-12-20",
+   "queried_at": "2026-12-20T02:37:37.167Z",
+   "fields_hash": "0d430ddaa0d4eb28d94a1d01ea6583087fd8abf8f822431c1013b7ae5abf33bb",
+   "raw_hash": "bc07042097820f87cdf4332c98673e751113ea32cbd757a949f92aeab9a365af",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
+    "abuse_phone",
+    "created",
+    "dnssec",
+    "expires",
+    "nameservers",
+    "rdap_build",
+    "rdap_server",
+    "registrant_country",
+    "registrant_org",
+    "registrar",
+    "roid",
     "status",
     "updated"
    ],
