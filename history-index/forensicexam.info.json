@@ -1,7 +1,7 @@
 {
  "domain": "forensicexam.info",
- "generated_at": "2026-12-20T09:49:50.719Z",
- "head": "27b42a4cedf457740d7953b04fc97422fd510fc3",
+ "generated_at": "2026-12-20T16:27:44.686Z",
+ "head": "fcdec6765da4010f34c65e2d157dca0544007240",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -17838,6 +17838,25 @@
    "blob": "53becf5bb60aeac03ea676f579f87c06c9752896",
    "date": "2026-12-20",
    "queried_at": "2026-12-20T09:49:03.154Z",
+   "fields_hash": "5a4f9e3e883bfbb38c6a6bd438c72a1060916e1286897e4dd59ce3b736c0e3bc",
+   "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": false,
+   "changed": [],
+   "anomalies": [
+    "status"
+   ],
+   "first": false
+  },
+  {
+   "commit": "fcdec6765da4010f34c65e2d157dca0544007240",
+   "committed_at": "2026-12-20T16:27:41Z",
+   "run_id": "50650026937",
+   "path": "snapshots/2026-12-20/forensicexam.info.json",
+   "blob": "ecc2b0ddcd21eb1ff82ba3e452c9882faaeb104c",
+   "date": "2026-12-20",
+   "queried_at": "2026-12-20T16:27:26.867Z",
    "fields_hash": "5a4f9e3e883bfbb38c6a6bd438c72a1060916e1286897e4dd59ce3b736c0e3bc",
    "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
    "fields_hash_ok": true,
