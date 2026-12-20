@@ -1,9 +1,9 @@
 {
   "domain": "masterbucks.com",
   "date": "2026-12-20",
-  "queried_at": "2026-12-20T02:37:54.369Z",
-  "raw_hash": "6974ea3bd4f70c740ac07f8d546c3189a8d54678c5def79250361af21b287449",
-  "fields_hash": "dada01c4ca9bb1d5d732a15e377eba9f0740e6de128c8fe6010fe82d4e7d5355",
+  "queried_at": "2026-12-20T09:48:45.812Z",
+  "raw_hash": "05ccef4c626d7863cfa6f34188af420e914cc85257e2a5598102de622ccf2524",
+  "fields_hash": "80b9a0a3f40928c776af3f385ee778ec7fe2bed9182a32ea2ae5d4cf58eff85b",
   "parsed": {
     "domain": "masterbucks.com",
     "registrar": "Epik LLC",
@@ -18,7 +18,7 @@
       "christian.ns.cloudflare.com"
     ],
     "created": "2010-10-21T18:53:43Z",
-    "updated": "2026-12-20T02:37:38Z",
+    "updated": "2026-12-20T09:48:38Z",
     "expires": "2027-10-21T18:53:43Z",
     "registrant_org": "Anonymize LLC",
     "registrant_country": "US",
@@ -36,7 +36,7 @@
       ],
       "nameservers": [],
       "created": "2010-10-21T18:53:43Z",
-      "updated": "2026-12-20T02:37:00Z",
+      "updated": "2026-12-20T09:48:00Z",
       "expires": "2027-10-21T18:53:43Z",
       "registrant_org": "Anonymize LLC",
       "registrant_country": "US",
@@ -58,7 +58,7 @@
         "christian.ns.cloudflare.com"
       ],
       "created": "2010-10-21T18:53:43Z",
-      "updated": "2026-12-20T02:37:38Z",
+      "updated": "2026-12-20T09:48:38Z",
       "expires": "2027-10-21T18:53:43Z",
       "registrant_org": null,
       "registrant_country": null,
@@ -77,10 +77,10 @@
         "epik": {
           "url": "https://rdap.epik.com/domain/masterbucks.com",
           "http_status": 200,
-          "fetched_at": "2026-12-20T02:38:01.033Z",
+          "fetched_at": "2026-12-20T09:48:52.471Z",
           "registrar": "Epik LLC",
           "iana_id": "617",
-          "updated": "2026-12-20T02:38:00Z",
+          "updated": "2026-12-20T09:48:00Z",
           "expires": "2027-10-21T18:53:43Z",
           "status": [
             "clientTransferProhibited"
@@ -88,8 +88,9 @@
         },
         "dynadot": {
           "url": "https://rdap.dynadot.com/domain/masterbucks.com",
-          "http_status": 404,
-          "fetched_at": "2026-12-20T02:38:02.913Z"
+          "http_status": null,
+          "fetched_at": "2026-12-20T09:48:54.339Z",
+          "error": "request to https://rdap.dynadot.com/domain/masterbucks.com failed, reason: "
         }
       }
     },
@@ -102,8 +103,8 @@
     "marketplace_listed": []
   },
   "raw": {
-    "registrar": "Domain Name: MASTERBUCKS.COM\nRegistry Domain ID: 1621551184_DOMAIN_COM-VRSN\nRegistrar WHOIS Server: whois.epik.com\nRegistrar URL: https://www.epik.com\nUpdated Date: 2026-10-08T01:22:11Z\nCreation Date: 2010-10-21T18:53:43Z\nRegistrar Registration Expiration Date: 2027-10-21T18:53:43Z\nRegistrar: Epik LLC\nRegistrar IANA ID: 617\nRegistrar Abuse Contact Email: abuse@epik.com\nRegistrar Abuse Contact Phone: +1.7373015923\nReseller: \nDomain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited\nRegistry Registrant ID: \nRegistrant Name: Privacy Administrator\nRegistrant Organization: Anonymize LLC\nRegistrant Street: 30 N Gould St STE E\nRegistrant City: Sheridan\nRegistrant State/Province: WY\nRegistrant Postal Code: 82801\nRegistrant Country: US\nRegistrant Phone: +1.7373015923\nRegistrant Phone Ext: \nRegistrant Fax: \nRegistrant Fax Ext: \nRegistrant Email: masterbucks.com-vf3q0a33ys12@anonymize.com\nRegistry Admin ID: \nAdmin Name: Privacy Administrator\nAdmin Organization: Anonymize LLC\nAdmin Street: 30 N Gould St STE E\nAdmin City: Sheridan\nAdmin State/Province: WY\nAdmin Postal Code: 82801\nAdmin Country: US\nAdmin Phone: +1.7373015923\nAdmin Phone Ext: \nAdmin Fax: \nAdmin Fax Ext: \nAdmin Email: masterbucks.com-vf3q0a33ys12@anonymize.com\nRegistry Tech ID: \nTech Name: Privacy Administrator\nTech Organization: Anonymize LLC\nTech Street: 30 N Gould St STE E\nTech City: Sheridan\nTech State/Province: WY\nTech Postal Code: 82801\nTech Country: US\nTech Phone: +1.7373015923\nTech Phone Ext: \nTech Fax: \nTech Fax Ext: \nTech Email: masterbucks.com-vf3q0a33ys12@anonymize.com\nName Server: AMY.NS.CLOUDFLARE.COM\nName Server: CHRISTIAN.NS.CLOUDFLARE.COM\nDNSSEC: Unsigned\nURL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/\n>>> Last update of WHOIS database: 2020-08-30T05:29:17Z <<<\n\nAll registrar data, including registrant WHOIS data, is provided for public, non-commerical use only.  Any information made available by Epik LLC and its affiliate registrars shall not be collected, distributed or used for any commercial activity.  Third parties to agree not to use the data to allow, enable, or otherwise support any marketing activities, regardless of the medium used. Such media include but are not limited to e-mail, telephone, facsimile, postal mail, SMS, and wireless alerts.\n",
-    "tld": "Domain Name: MASTERBUCKS.COM\nRegistry Domain ID: 1621551184_DOMAIN_COM-VRSN\nRegistrar WHOIS Server: whois.epik.com\nRegistrar URL: https://www.epik.com\nUpdated Date: 2026-10-08T01:22:11Z\nCreation Date: 2010-10-21T18:53:43Z\nRegistrar Registration Expiration Date: 2027-10-21T18:53:43Z\nRegistrar: Epik LLC\nRegistrar IANA ID: 617\nRegistrar Abuse Contact Email: abuse@epik.com\nRegistrar Abuse Contact Phone: +1.7373015923\nReseller: \nDomain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited\nRegistry Registrant ID: \nRegistrant Name: Privacy Administrator\nRegistrant Organization: Anonymize LLC\nRegistrant Street: 30 N Gould St STE E\nRegistrant City: Sheridan\nRegistrant State/Province: WY\nRegistrant Postal Code: 82801\nRegistrant Country: US\nRegistrant Phone: +1.7373015923\nRegistrant Phone Ext: \nRegistrant Fax: \nRegistrant Fax Ext: \nRegistrant Email: masterbucks.com-vf3q0a33ys12@anonymize.com\nRegistry Admin ID: \nAdmin Name: Privacy Administrator\nAdmin Organization: Anonymize LLC\nAdmin Street: 30 N Gould St STE E\nAdmin City: Sheridan\nAdmin State/Province: WY\nAdmin Postal Code: 82801\nAdmin Country: US\nAdmin Phone: +1.7373015923\nAdmin Phone Ext: \nAdmin Fax: \nAdmin Fax Ext: \nAdmin Email: masterbucks.com-vf3q0a33ys12@anonymize.com\nRegistry Tech ID: \nTech Name: Privacy Administrator\nTech Organization: Anonymize LLC\nTech Street: 30 N Gould St STE E\nTech City: Sheridan\nTech State/Province: WY\nTech Postal Code: 82801\nTech Country: US\nTech Phone: +1.7373015923\nTech Phone Ext: \nTech Fax: \nTech Fax Ext: \nTech Email: masterbucks.com-vf3q0a33ys12@anonymize.com\nName Server: AMY.NS.CLOUDFLARE.COM\nName Server: CHRISTIAN.NS.CLOUDFLARE.COM\nDNSSEC: Unsigned\nURL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/\n>>> Last update of WHOIS database: 2020-08-30T05:29:17Z <<<\n\nAll registrar data, including registrant WHOIS data, is provided for public, non-commerical use only.  Any information made available by Epik LLC and its affiliate registrars shall not be collected, distributed or used for any commercial activity.  Third parties to agree not to use the data to allow, enable, or otherwise support any marketing activities, regardless of the medium used. Such media include but are not limited to e-mail, telephone, facsimile, postal mail, SMS, and wireless alerts.\n",
+    "registrar": "Domain Name: MASTERBUCKS.COM\nRegistry Domain ID: 1621551184_DOMAIN_COM-VRSN\nRegistrar WHOIS Server: whois.epik.com\nRegistrar URL: https://www.epik.com\nUpdated Date: 2026-10-08T01:22:11Z\nCreation Date: 2010-10-21T18:53:43Z\nRegistrar Registration Expiration Date: 2027-10-21T18:53:43Z\nRegistrar: Epik LLC\nRegistrar IANA ID: 617\nRegistrar Abuse Contact Email: abuse@epik.com\nRegistrar Abuse Contact Phone: +1.7373015923\nReseller: \nDomain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited\nRegistry Registrant ID: \nRegistrant Name: Privacy Administrator\nRegistrant Organization: Anonymize LLC\nRegistrant Street: 30 N Gould St STE E\nRegistrant City: Sheridan\nRegistrant State/Province: WY\nRegistrant Postal Code: 82801\nRegistrant Country: US\nRegistrant Phone: +1.7373015923\nRegistrant Phone Ext: \nRegistrant Fax: \nRegistrant Fax Ext: \nRegistrant Email: masterbucks.com-u7rtp73nhap0@anonymize.com\nRegistry Admin ID: \nAdmin Name: Privacy Administrator\nAdmin Organization: Anonymize LLC\nAdmin Street: 30 N Gould St STE E\nAdmin City: Sheridan\nAdmin State/Province: WY\nAdmin Postal Code: 82801\nAdmin Country: US\nAdmin Phone: +1.7373015923\nAdmin Phone Ext: \nAdmin Fax: \nAdmin Fax Ext: \nAdmin Email: masterbucks.com-u7rtp73nhap0@anonymize.com\nRegistry Tech ID: \nTech Name: Privacy Administrator\nTech Organization: Anonymize LLC\nTech Street: 30 N Gould St STE E\nTech City: Sheridan\nTech State/Province: WY\nTech Postal Code: 82801\nTech Country: US\nTech Phone: +1.7373015923\nTech Phone Ext: \nTech Fax: \nTech Fax Ext: \nTech Email: masterbucks.com-u7rtp73nhap0@anonymize.com\nName Server: AMY.NS.CLOUDFLARE.COM\nName Server: CHRISTIAN.NS.CLOUDFLARE.COM\nDNSSEC: Unsigned\nURL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/\n>>> Last update of WHOIS database: 2020-08-30T05:29:17Z <<<\n\nAll registrar data, including registrant WHOIS data, is provided for public, non-commerical use only.  Any information made available by Epik LLC and its affiliate registrars shall not be collected, distributed or used for any commercial activity.  Third parties to agree not to use the data to allow, enable, or otherwise support any marketing activities, regardless of the medium used. Such media include but are not limited to e-mail, telephone, facsimile, postal mail, SMS, and wireless alerts.\n",
+    "tld": "Domain Name: MASTERBUCKS.COM\nRegistry Domain ID: 1621551184_DOMAIN_COM-VRSN\nRegistrar WHOIS Server: whois.epik.com\nRegistrar URL: https://www.epik.com\nUpdated Date: 2026-10-08T01:22:11Z\nCreation Date: 2010-10-21T18:53:43Z\nRegistrar Registration Expiration Date: 2027-10-21T18:53:43Z\nRegistrar: Epik LLC\nRegistrar IANA ID: 617\nRegistrar Abuse Contact Email: abuse@epik.com\nRegistrar Abuse Contact Phone: +1.7373015923\nReseller: \nDomain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited\nRegistry Registrant ID: \nRegistrant Name: Privacy Administrator\nRegistrant Organization: Anonymize LLC\nRegistrant Street: 30 N Gould St STE E\nRegistrant City: Sheridan\nRegistrant State/Province: WY\nRegistrant Postal Code: 82801\nRegistrant Country: US\nRegistrant Phone: +1.7373015923\nRegistrant Phone Ext: \nRegistrant Fax: \nRegistrant Fax Ext: \nRegistrant Email: masterbucks.com-u7rtp73nhap0@anonymize.com\nRegistry Admin ID: \nAdmin Name: Privacy Administrator\nAdmin Organization: Anonymize LLC\nAdmin Street: 30 N Gould St STE E\nAdmin City: Sheridan\nAdmin State/Province: WY\nAdmin Postal Code: 82801\nAdmin Country: US\nAdmin Phone: +1.7373015923\nAdmin Phone Ext: \nAdmin Fax: \nAdmin Fax Ext: \nAdmin Email: masterbucks.com-u7rtp73nhap0@anonymize.com\nRegistry Tech ID: \nTech Name: Privacy Administrator\nTech Organization: Anonymize LLC\nTech Street: 30 N Gould St STE E\nTech City: Sheridan\nTech State/Province: WY\nTech Postal Code: 82801\nTech Country: US\nTech Phone: +1.7373015923\nTech Phone Ext: \nTech Fax: \nTech Fax Ext: \nTech Email: masterbucks.com-u7rtp73nhap0@anonymize.com\nName Server: AMY.NS.CLOUDFLARE.COM\nName Server: CHRISTIAN.NS.CLOUDFLARE.COM\nDNSSEC: Unsigned\nURL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/\n>>> Last update of WHOIS database: 2020-08-30T05:29:17Z <<<\n\nAll registrar data, including registrant WHOIS data, is provided for public, non-commerical use only.  Any information made available by Epik LLC and its affiliate registrars shall not be collected, distributed or used for any commercial activity.  Third parties to agree not to use the data to allow, enable, or otherwise support any marketing activities, regardless of the medium used. Such media include but are not limited to e-mail, telephone, facsimile, postal mail, SMS, and wireless alerts.\n",
     "tld_rdap": {
       "objectClassName": "domain",
       "handle": "1621551184_DOMAIN_COM-VRSN",
@@ -219,7 +220,7 @@
         },
         {
           "eventAction": "last update of RDAP database",
-          "eventDate": "2026-12-20T02:37:38Z"
+          "eventDate": "2026-12-20T09:48:38Z"
         }
       ],
       "secureDNS": {
@@ -653,7 +654,7 @@
         },
         {
           "eventAction": "last update of RDAP database",
-          "eventDate": "2026-12-20T02:37:00Z"
+          "eventDate": "2026-12-20T09:48:00Z"
         }
       ],
       "status": [
@@ -768,7 +769,7 @@
       "epik": {
         "url": "https://rdap.epik.com/domain/masterbucks.com",
         "status": 200,
-        "fetched_at": "2026-12-20T02:38:01.033Z",
+        "fetched_at": "2026-12-20T09:48:52.471Z",
         "body": {
           "objectClassName": "domain",
           "handle": "1621551184_DOMAIN_COM-VRSN",
@@ -1137,7 +1138,7 @@
             },
             {
               "eventAction": "last update of RDAP database",
-              "eventDate": "2026-12-20T02:38:00Z"
+              "eventDate": "2026-12-20T09:48:00Z"
             }
           ],
           "status": [
@@ -1249,69 +1250,13 @@
       },
       "dynadot": {
         "url": "https://rdap.dynadot.com/domain/masterbucks.com",
-        "status": 404,
-        "fetched_at": "2026-12-20T02:38:02.913Z",
-        "body": {
-          "rdapConformance": [
-            "rdap_level_0",
-            "icann_rdap_response_profile_1",
-            "icann_rdap_technical_implementation_guide_1",
-            "redacted"
-          ],
-          "notices": [
-            {
-              "title": "Status Codes",
-              "description": [
-                "For more information on domain status codes, please visit https://icann.org/epp"
-              ],
-              "links": [
-                {
-                  "rel": "glossary",
-                  "value": "https://rdap.dynadot.com/domain/masterbucks.com",
-                  "href": "https://icann.org/epp",
-                  "type": "text/html"
-                }
-              ]
-            },
-            {
-              "title": "RDDS Inaccuracy Complaint Form",
-              "description": [
-                "URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf"
-              ],
-              "links": [
-                {
-                  "rel": "help",
-                  "value": "https://rdap.dynadot.com/domain/masterbucks.com",
-                  "href": "https://icann.org/wicf",
-                  "type": "text/html"
-                }
-              ]
-            },
-            {
-              "title": "Terms of Service",
-              "description": [
-                "URL of the Dynadot terms of service: https://www.dynadot.com/registration_agreement.html"
-              ],
-              "links": [
-                {
-                  "rel": "terms-of-service",
-                  "value": "https://rdap.dynadot.com/domain/masterbucks.com",
-                  "href": "https://www.dynadot.com/registration_agreement.html",
-                  "type": "text/html"
-                }
-              ]
-            }
-          ],
-          "errorCode": 404,
-          "title": "Error in processing the request",
-          "description": [
-            "Not found"
-          ]
-        }
+        "status": null,
+        "fetched_at": "2026-12-20T09:48:54.339Z",
+        "error": "request to https://rdap.dynadot.com/domain/masterbucks.com failed, reason: "
       }
     },
     "web": {
-      "captured_at": "2026-12-20T02:38:03.218Z",
+      "captured_at": "2026-12-20T09:48:54.593Z",
       "dns": {
         "a": [
           "104.21.67.89",
@@ -1381,7 +1326,7 @@
           "title": null,
           "body_sha256": "57f5351b99dc9ff2cc5a8a9fd33cd26ec591e2036662d4ea834b0bd320d5e3a3",
           "error": null,
-          "fetched_at": "2026-12-20T02:38:06.052Z"
+          "fetched_at": "2026-12-20T09:48:57.619Z"
         },
         "sedo": {
           "url": "https://sedo.com/search/details/?domain=masterbucks.com",
@@ -1393,7 +1338,7 @@
           "title": "Domain Details Page",
           "body_sha256": "e55b40992ebb65e2dbcb580232fb852c1825dc8570272be3a8d430119acce4a7",
           "error": null,
-          "fetched_at": "2026-12-20T02:38:07.590Z"
+          "fetched_at": "2026-12-20T09:48:59.216Z"
         },
         "atom": {
           "url": "https://www.atom.com/name/masterbucks",
@@ -1403,9 +1348,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "db78d8f63b0655a70c52602479cfbc51c0927133f0fb52466f603920a443ce69",
+          "body_sha256": "8f41618f1cb1475469bfa513c57f7d24097245982d8974b85c3847c3963b5389",
           "error": null,
-          "fetched_at": "2026-12-20T02:38:08.818Z"
+          "fetched_at": "2026-12-20T09:49:00.450Z"
         },
         "dynadot_market": {
           "url": "https://www.dynadot.com/market/user-listings/masterbucks.com",
@@ -1417,7 +1362,7 @@
           "title": null,
           "body_sha256": "e9080b56cd3d6948aa8339d561ba5101f8c5288a5fb757551ee293b84206b654",
           "error": null,
-          "fetched_at": "2026-12-20T02:38:10.194Z"
+          "fetched_at": "2026-12-20T09:49:01.902Z"
         },
         "namecheap_market": {
           "url": "https://www.namecheap.com/market/buynow/masterbucks.com/",
@@ -1427,9 +1372,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "5fa9a9f44a2d677d072fff8be10cd08d9fa7ddb617ac93856e1329034d2fc7ae",
+          "body_sha256": "426c3cb2a392825e5e9b8d681ae2e41c1bcf2ef8de8ab9ad8d65cc4e2ecd4897",
           "error": null,
-          "fetched_at": "2026-12-20T02:38:11.443Z"
+          "fetched_at": "2026-12-20T09:49:03.153Z"
         }
       }
     }
