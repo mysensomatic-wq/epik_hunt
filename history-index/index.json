@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-21T20:31:44.345Z",
+  "generated_at": "2026-12-22T04:38:50.136Z",
   "generator": "src/history_index.js",
-  "head": "eb4630bac335be2939d67b6a0ff319e7fe6e64d3",
+  "head": "a560a49258c5d5c51c54cd440b87fcd98de7873a",
   "repo": "mysensomatic-wq/epik_hunt",
   "note": "Derived from git history of snapshots/. Not evidence by itself: every entry names a commit and blob that can be checked in git.",
   "domains": {
     "cryptoweed.com": {
       "file": "cryptoweed.com.json",
-      "versions": 1197,
-      "hash_changes": 1191,
+      "versions": 1198,
+      "hash_changes": 1192,
       "hash_failures": 0,
       "first": "2026-04-12T12:33:47-04:00",
-      "last": "2026-12-21T20:31:41Z"
+      "last": "2026-12-22T04:38:46Z"
     },
     "epikraaviolations.com": {
       "file": "epikraaviolations.com.json",
-      "versions": 1197,
-      "hash_changes": 1193,
+      "versions": 1198,
+      "hash_changes": 1194,
       "hash_failures": 0,
       "first": "2026-04-12T12:33:47-04:00",
-      "last": "2026-12-21T20:31:41Z"
+      "last": "2026-12-22T04:38:46Z"
     },
     "epikroidsarefake.org": {
       "file": "epikroidsarefake.org.json",
-      "versions": 1197,
-      "hash_changes": 1191,
+      "versions": 1198,
+      "hash_changes": 1192,
       "hash_failures": 0,
       "first": "2026-04-12T12:33:47-04:00",
-      "last": "2026-12-21T20:31:41Z"
+      "last": "2026-12-22T04:38:46Z"
     },
     "masterbucks.com": {
       "file": "masterbucks.com.json",
-      "versions": 1197,
-      "hash_changes": 1190,
+      "versions": 1198,
+      "hash_changes": 1191,
       "hash_failures": 0,
       "first": "2026-04-12T12:33:47-04:00",
-      "last": "2026-12-21T20:31:41Z"
+      "last": "2026-12-22T04:38:46Z"
     },
     "forensicexam.info": {
       "file": "forensicexam.info.json",
-      "versions": 863,
+      "versions": 864,
       "hash_changes": 477,
       "hash_failures": 0,
       "first": "2026-06-12T18:56:22Z",
-      "last": "2026-12-21T20:31:41Z"
+      "last": "2026-12-22T04:38:46Z"
     }
   }
 }
