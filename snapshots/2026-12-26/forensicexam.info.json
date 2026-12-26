@@ -1,0 +1,254 @@
+{
+  "domain": "forensicexam.info",
+  "date": "2026-12-26",
+  "queried_at": "2026-12-26T03:38:45.211Z",
+  "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
+  "fields_hash": "5a4f9e3e883bfbb38c6a6bd438c72a1060916e1286897e4dd59ce3b736c0e3bc",
+  "parsed": {
+    "domain": "forensicexam.info",
+    "registrar": null,
+    "registrar_iana_id": null,
+    "rdap_server": null,
+    "rdap_build": null,
+    "status": [],
+    "nameservers": [],
+    "created": null,
+    "updated": null,
+    "expires": null,
+    "registrant_org": null,
+    "registrant_country": null,
+    "dnssec": null,
+    "roid": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "anomalies": {
+      "status": "Domain has no status codes reported"
+    },
+    "cross_registrar": {
+      "registry_registrar": null,
+      "registry_iana_id": null,
+      "registrar_whois_server": "whois.epik.com",
+      "epik_whois": null,
+      "watched_rdap": {
+        "epik": {
+          "url": "https://rdap.epik.com/domain/forensicexam.info",
+          "http_status": 404,
+          "fetched_at": "2026-12-26T03:39:19.236Z"
+        },
+        "dynadot": {
+          "url": "https://rdap.dynadot.com/domain/forensicexam.info",
+          "http_status": 404,
+          "fetched_at": "2026-12-26T03:39:20.910Z"
+        }
+      }
+    },
+    "site_final_url": null,
+    "site_status": "unreachable",
+    "site_title": null,
+    "site_sale_signals": [],
+    "site_disabled": null,
+    "site_platform": null,
+    "marketplace_listed": []
+  },
+  "raw": {
+    "registrar": "NOT FOUND\n",
+    "tld": null,
+    "tld_rdap": {
+      "error": "RDAP fetch failed: The user aborted a request."
+    },
+    "registrar_rdap": null,
+    "registrar_whois_server": "whois.epik.com",
+    "epik_whois": null,
+    "watched_rdap": {
+      "epik": {
+        "url": "https://rdap.epik.com/domain/forensicexam.info",
+        "status": 404,
+        "fetched_at": "2026-12-26T03:39:19.236Z",
+        "body": {
+          "errorCode": 404,
+          "title": "Not Found",
+          "rdapConformance": [
+            "rdap_level_0",
+            "icann_rdap_response_profile_1",
+            "icann_rdap_technical_implementation_guide_1"
+          ]
+        }
+      },
+      "dynadot": {
+        "url": "https://rdap.dynadot.com/domain/forensicexam.info",
+        "status": 404,
+        "fetched_at": "2026-12-26T03:39:20.910Z",
+        "body": {
+          "rdapConformance": [
+            "rdap_level_0",
+            "icann_rdap_response_profile_1",
+            "icann_rdap_technical_implementation_guide_1",
+            "redacted"
+          ],
+          "notices": [
+            {
+              "title": "Status Codes",
+              "description": [
+                "For more information on domain status codes, please visit https://icann.org/epp"
+              ],
+              "links": [
+                {
+                  "rel": "glossary",
+                  "value": "https://rdap.dynadot.com/domain/forensicexam.info",
+                  "href": "https://icann.org/epp",
+                  "type": "text/html"
+                }
+              ]
+            },
+            {
+              "title": "RDDS Inaccuracy Complaint Form",
+              "description": [
+                "URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf"
+              ],
+              "links": [
+                {
+                  "rel": "help",
+                  "value": "https://rdap.dynadot.com/domain/forensicexam.info",
+                  "href": "https://icann.org/wicf",
+                  "type": "text/html"
+                }
+              ]
+            },
+            {
+              "title": "Terms of Service",
+              "description": [
+                "URL of the Dynadot terms of service: https://www.dynadot.com/registration_agreement.html"
+              ],
+              "links": [
+                {
+                  "rel": "terms-of-service",
+                  "value": "https://rdap.dynadot.com/domain/forensicexam.info",
+                  "href": "https://www.dynadot.com/registration_agreement.html",
+                  "type": "text/html"
+                }
+              ]
+            }
+          ],
+          "errorCode": 404,
+          "title": "Error in processing the request",
+          "description": [
+            "Not found"
+          ]
+        }
+      }
+    },
+    "web": {
+      "captured_at": "2026-12-26T03:39:21.006Z",
+      "dns": {
+        "a": [],
+        "ns": [],
+        "errors": [
+          "A: ENOTFOUND",
+          "NS: ENOTFOUND"
+        ]
+      },
+      "http": {
+        "start_url": "http://forensicexam.info/",
+        "hops": [
+          {
+            "url": "http://forensicexam.info/",
+            "status": null,
+            "location": null,
+            "server": null,
+            "error": "request to http://forensicexam.info/ failed, reason: getaddrinfo ENOTFOUND forensicexam.info"
+          }
+        ],
+        "final_url": "http://forensicexam.info/",
+        "final_status": null,
+        "final_error": "request to http://forensicexam.info/ failed, reason: getaddrinfo ENOTFOUND forensicexam.info",
+        "content_type": null,
+        "title": null,
+        "body_sha256": null,
+        "body_length": 0,
+        "text_excerpt": ""
+      },
+      "https": {
+        "start_url": "https://forensicexam.info/",
+        "hops": [
+          {
+            "url": "https://forensicexam.info/",
+            "status": null,
+            "location": null,
+            "server": null,
+            "error": "request to https://forensicexam.info/ failed, reason: getaddrinfo ENOTFOUND forensicexam.info"
+          }
+        ],
+        "final_url": "https://forensicexam.info/",
+        "final_status": null,
+        "final_error": "request to https://forensicexam.info/ failed, reason: getaddrinfo ENOTFOUND forensicexam.info",
+        "content_type": null,
+        "title": null,
+        "body_sha256": null,
+        "body_length": 0,
+        "text_excerpt": ""
+      },
+      "marketplaces": {
+        "afternic": {
+          "url": "https://www.afternic.com/domain/forensicexam.info",
+          "http_status": 307,
+          "location": "https://www.afternic.com/_error",
+          "state": "unknown",
+          "mentions": 0,
+          "blocked": false,
+          "title": null,
+          "body_sha256": "57f5351b99dc9ff2cc5a8a9fd33cd26ec591e2036662d4ea834b0bd320d5e3a3",
+          "error": null,
+          "fetched_at": "2026-12-26T03:39:23.757Z"
+        },
+        "sedo": {
+          "url": "https://sedo.com/search/details/?domain=forensicexam.info",
+          "http_status": 503,
+          "location": null,
+          "state": "unknown",
+          "mentions": 0,
+          "blocked": false,
+          "title": "The page is temporarily unavailable",
+          "body_sha256": "3e3338f9c465e5a80a8dccb56295eaa9d185b51564784d61fb9c9a9d1592b80e",
+          "error": null,
+          "fetched_at": "2026-12-26T03:39:25.480Z"
+        },
+        "atom": {
+          "url": "https://www.atom.com/name/forensicexam",
+          "http_status": 403,
+          "location": null,
+          "state": "blocked",
+          "mentions": 0,
+          "blocked": true,
+          "title": "Just a moment...",
+          "body_sha256": "7c727b8bc7abd3e7ed5a43c93fbc521ba47d9dccd1db8dbc4abbcaf345fb0114",
+          "error": null,
+          "fetched_at": "2026-12-26T03:39:26.710Z"
+        },
+        "dynadot_market": {
+          "url": "https://www.dynadot.com/market/user-listings/forensicexam.info",
+          "http_status": 403,
+          "location": null,
+          "state": "blocked",
+          "mentions": 0,
+          "blocked": true,
+          "title": "Just a moment...",
+          "body_sha256": "2dd804c8e13a91fccbeba3447ad9d40d38392da68bf4b5fe1fd77733c8d4eeda",
+          "error": null,
+          "fetched_at": "2026-12-26T03:39:27.941Z"
+        },
+        "namecheap_market": {
+          "url": "https://www.namecheap.com/market/buynow/forensicexam.info/",
+          "http_status": 403,
+          "location": null,
+          "state": "blocked",
+          "mentions": 0,
+          "blocked": true,
+          "title": "Just a moment...",
+          "body_sha256": "488142dd9931c985aad6b5d46efa605ca9e249b0626c1cd4a9f491ed3dd44d21",
+          "error": null,
+          "fetched_at": "2026-12-26T03:39:29.185Z"
+        }
+      }
+    }
+  }
+}

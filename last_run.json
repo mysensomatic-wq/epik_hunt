@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-25",
-  "started_at": "2026-12-25T23:36:20.116Z",
-  "finished_at": "2026-12-25T23:38:03.925Z",
+  "date": "2026-12-26",
+  "started_at": "2026-12-26T03:36:16.346Z",
+  "finished_at": "2026-12-26T03:39:29.190Z",
   "success": true,
   "domains_checked": 5,
   "changed_count": 4,
-  "error_count": 0
+  "error_count": 1
 }
