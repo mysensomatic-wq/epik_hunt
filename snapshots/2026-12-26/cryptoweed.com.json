@@ -1,9 +1,9 @@
 {
   "domain": "cryptoweed.com",
   "date": "2026-12-26",
-  "queried_at": "2026-12-26T10:40:59.004Z",
+  "queried_at": "2026-12-26T17:01:21.701Z",
   "raw_hash": "419191658973d0c965e8ab4baffb95d5d71a13599c2cf4a60a9666b47e82c63a",
-  "fields_hash": "8d8701faab51369f876837a731be40fd8bd852673c39b9b76cdf77aceb9dae1c",
+  "fields_hash": "ffa047d4429dc7d0e7e6e97ecf663bdd78649caaf56e12335b63ac8693391a87",
   "parsed": {
     "domain": "cryptoweed.com",
     "registrar": "DYNADOT LLC",
@@ -18,7 +18,7 @@
       "ns2.dynadot.com"
     ],
     "created": "2016-03-18T21:40:46Z",
-    "updated": "2026-12-26T10:40:43Z",
+    "updated": "2026-12-26T17:01:13Z",
     "expires": "2028-03-18T21:40:46Z",
     "registrant_org": "Super Privacy Service LTD c/o Dynadot",
     "registrant_country": "US",
@@ -61,7 +61,7 @@
         "ns2.dynadot.com"
       ],
       "created": "2016-03-18T21:40:46Z",
-      "updated": "2026-12-26T10:40:43Z",
+      "updated": "2026-12-26T17:01:13Z",
       "expires": "2028-03-18T21:40:46Z",
       "registrant_org": null,
       "registrant_country": null,
@@ -92,12 +92,12 @@
         "epik": {
           "url": "https://rdap.epik.com/domain/cryptoweed.com",
           "http_status": 404,
-          "fetched_at": "2026-12-26T10:41:06.097Z"
+          "fetched_at": "2026-12-26T17:01:29.275Z"
         },
         "dynadot": {
           "url": "https://rdap.dynadot.com/domain/cryptoweed.com",
           "http_status": 200,
-          "fetched_at": "2026-12-26T10:41:07.940Z",
+          "fetched_at": "2026-12-26T17:01:31.197Z",
           "registrar": "DYNADOT LLC",
           "iana_id": "472",
           "updated": "2026-12-25T05:36:20Z",
@@ -108,8 +108,8 @@
         }
       }
     },
-    "site_final_url": "https://registrar-transfers.com/",
-    "site_status": 500,
+    "site_final_url": "http://www.registrar-transfers.com/en_US/whois-suspension-register.jsp",
+    "site_status": 200,
     "site_title": "Authorization",
     "site_sale_signals": [],
     "site_disabled": "temporarily disabled",
@@ -234,7 +234,7 @@
         },
         {
           "eventAction": "last update of RDAP database",
-          "eventDate": "2026-12-26T10:40:43Z"
+          "eventDate": "2026-12-26T17:01:13Z"
         }
       ],
       "secureDNS": {
@@ -857,12 +857,12 @@
       ]
     },
     "registrar_whois_server": "whois.dynadot.com",
-    "epik_whois": "Domain Name: CRYPTOWEED.COM\nRegistry Domain ID: 2013616432_DOMAIN_COM-VRSN\nRegistrar WHOIS Server: whois.epik.com\nRegistrar URL: https://www.epik.com\nUpdated Date: 2026-11-01T21:44:58Z\nCreation Date: 2016-03-18T21:40:46Z\nRegistrar Registration Expiration Date: 2027-03-18T21:40:46Z\nRegistrar: Epik LLC\nRegistrar IANA ID: 617\nRegistrar Abuse Contact Email: abuse@epik.com\nRegistrar Abuse Contact Phone: +1.7373015923\nReseller: \nDomain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited\nRegistry Registrant ID: \nRegistrant Name: Privacy Administrator\nRegistrant Organization: Anonymize LLC\nRegistrant Street: 30 N Gould St STE E\nRegistrant City: Sheridan\nRegistrant State/Province: WY\nRegistrant Postal Code: 82801\nRegistrant Country: US\nRegistrant Phone: +1.7373015923\nRegistrant Phone Ext: \nRegistrant Fax: \nRegistrant Fax Ext: \nRegistrant Email: cryptoweed.com-skq3ec1023qc@anonymize.com\nRegistry Admin ID: \nAdmin Name: Privacy Administrator\nAdmin Organization: Anonymize LLC\nAdmin Street: 30 N Gould St STE E\nAdmin City: Sheridan\nAdmin State/Province: WY\nAdmin Postal Code: 82801\nAdmin Country: US\nAdmin Phone: +1.7373015923\nAdmin Phone Ext: \nAdmin Fax: \nAdmin Fax Ext: \nAdmin Email: cryptoweed.com-skq3ec1023qc@anonymize.com\nRegistry Tech ID: \nTech Name: Privacy Administrator\nTech Organization: Anonymize LLC\nTech Street: 30 N Gould St STE E\nTech City: Sheridan\nTech State/Province: WY\nTech Postal Code: 82801\nTech Country: US\nTech Phone: +1.7373015923\nTech Phone Ext: \nTech Fax: \nTech Fax Ext: \nTech Email: cryptoweed.com-skq3ec1023qc@anonymize.com\nName Server: NS1.DYNADOT.COM\nName Server: NS2.DYNADOT.COM\nDNSSEC: Unsigned\nURL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/\n>>> Last update of WHOIS database:  <<<\n\nAll registrar data, including registrant WHOIS data, is provided for public, non-commerical use only.  Any information made available by Epik LLC and its affiliate registrars shall not be collected, distributed or used for any commercial activity.  Third parties to agree not to use the data to allow, enable, or otherwise support any marketing activities, regardless of the medium used. Such media include but are not limited to e-mail, telephone, facsimile, postal mail, SMS, and wireless alerts.\n",
+    "epik_whois": "Domain Name: CRYPTOWEED.COM\nRegistry Domain ID: 2013616432_DOMAIN_COM-VRSN\nRegistrar WHOIS Server: whois.epik.com\nRegistrar URL: https://www.epik.com\nUpdated Date: 2026-11-01T21:44:58Z\nCreation Date: 2016-03-18T21:40:46Z\nRegistrar Registration Expiration Date: 2027-03-18T21:40:46Z\nRegistrar: Epik LLC\nRegistrar IANA ID: 617\nRegistrar Abuse Contact Email: abuse@epik.com\nRegistrar Abuse Contact Phone: +1.7373015923\nReseller: \nDomain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited\nRegistry Registrant ID: \nRegistrant Name: Privacy Administrator\nRegistrant Organization: Anonymize LLC\nRegistrant Street: 30 N Gould St STE E\nRegistrant City: Sheridan\nRegistrant State/Province: WY\nRegistrant Postal Code: 82801\nRegistrant Country: US\nRegistrant Phone: +1.7373015923\nRegistrant Phone Ext: \nRegistrant Fax: \nRegistrant Fax Ext: \nRegistrant Email: cryptoweed.com-1jxzwjry1hmpf@anonymize.com\nRegistry Admin ID: \nAdmin Name: Privacy Administrator\nAdmin Organization: Anonymize LLC\nAdmin Street: 30 N Gould St STE E\nAdmin City: Sheridan\nAdmin State/Province: WY\nAdmin Postal Code: 82801\nAdmin Country: US\nAdmin Phone: +1.7373015923\nAdmin Phone Ext: \nAdmin Fax: \nAdmin Fax Ext: \nAdmin Email: cryptoweed.com-1jxzwjry1hmpf@anonymize.com\nRegistry Tech ID: \nTech Name: Privacy Administrator\nTech Organization: Anonymize LLC\nTech Street: 30 N Gould St STE E\nTech City: Sheridan\nTech State/Province: WY\nTech Postal Code: 82801\nTech Country: US\nTech Phone: +1.7373015923\nTech Phone Ext: \nTech Fax: \nTech Fax Ext: \nTech Email: cryptoweed.com-1jxzwjry1hmpf@anonymize.com\nName Server: NS1.DYNADOT.COM\nName Server: NS2.DYNADOT.COM\nDNSSEC: Unsigned\nURL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/\n>>> Last update of WHOIS database:  <<<\n\nAll registrar data, including registrant WHOIS data, is provided for public, non-commerical use only.  Any information made available by Epik LLC and its affiliate registrars shall not be collected, distributed or used for any commercial activity.  Third parties to agree not to use the data to allow, enable, or otherwise support any marketing activities, regardless of the medium used. Such media include but are not limited to e-mail, telephone, facsimile, postal mail, SMS, and wireless alerts.\n",
     "watched_rdap": {
       "epik": {
         "url": "https://rdap.epik.com/domain/cryptoweed.com",
         "status": 404,
-        "fetched_at": "2026-12-26T10:41:06.097Z",
+        "fetched_at": "2026-12-26T17:01:29.275Z",
         "body": {
           "errorCode": 404,
           "title": "Not Found",
@@ -876,7 +876,7 @@
       "dynadot": {
         "url": "https://rdap.dynadot.com/domain/cryptoweed.com",
         "status": 200,
-        "fetched_at": "2026-12-26T10:41:07.940Z",
+        "fetched_at": "2026-12-26T17:01:31.197Z",
         "body": {
           "rdapConformance": [
             "rdap_level_0",
@@ -1436,10 +1436,10 @@
       }
     },
     "web": {
-      "captured_at": "2026-12-26T10:41:07.946Z",
+      "captured_at": "2026-12-26T17:01:31.267Z",
       "dns": {
         "a": [
-          "137.131.40.164"
+          "132.226.59.218"
         ],
         "ns": [
           "ns1.dynadot.com",
@@ -1453,26 +1453,26 @@
           {
             "url": "http://cryptoweed.com/",
             "status": 301,
-            "location": "https://registrar-transfers.com/?whois-suspension-bluehost.jsp",
+            "location": "http://www.registrar-transfers.com/en_US/whois-suspension-register.jsp",
             "server": null,
             "error": null
           },
           {
-            "url": "https://registrar-transfers.com/?whois-suspension-bluehost.jsp",
-            "status": 500,
+            "url": "http://www.registrar-transfers.com/en_US/whois-suspension-register.jsp",
+            "status": 200,
             "location": null,
             "server": "cloudflare",
             "error": null
           }
         ],
-        "final_url": "https://registrar-transfers.com/?whois-suspension-bluehost.jsp",
-        "final_status": 500,
+        "final_url": "http://www.registrar-transfers.com/en_US/whois-suspension-register.jsp",
+        "final_status": 200,
         "final_error": null,
         "content_type": "text/html;charset=ISO-8859-1",
         "title": "Authorization",
-        "body_sha256": "2074f7a38c8b8280556c6174c1efe7e6a28b868cac1cafb3c17225457d1c59de",
-        "body_length": 1995,
-        "text_excerpt": "Authorization This domain has been temporarily disabled. If you own this domain,please log in to your account manager to re-enable the domain."
+        "body_sha256": "9eb62bbb4fbcfb7209cc8fc849f35c27dccd08808f8e489a887b2c98caa94ba6",
+        "body_length": 1765,
+        "text_excerpt": "Authorization Domain Temporarily Disabled This domain has been temporarily disabled. If you own this domain,please log in to your account manager to re-enable the domain."
       },
       "https": {
         "start_url": "https://cryptoweed.com/",
@@ -1505,7 +1505,7 @@
           "title": null,
           "body_sha256": "57f5351b99dc9ff2cc5a8a9fd33cd26ec591e2036662d4ea834b0bd320d5e3a3",
           "error": null,
-          "fetched_at": "2026-12-26T10:41:31.177Z"
+          "fetched_at": "2026-12-26T17:01:55.962Z"
         },
         "sedo": {
           "url": "https://sedo.com/search/details/?domain=cryptoweed.com",
@@ -1517,7 +1517,7 @@
           "title": "Domain Details Page",
           "body_sha256": "e55b40992ebb65e2dbcb580232fb852c1825dc8570272be3a8d430119acce4a7",
           "error": null,
-          "fetched_at": "2026-12-26T10:41:32.927Z"
+          "fetched_at": "2026-12-26T17:01:57.589Z"
         },
         "atom": {
           "url": "https://www.atom.com/name/cryptoweed",
@@ -1527,9 +1527,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "b2229ad3c869d4a7bbbe5b5cc2ea290ca73e71a56434a62279b481b41fab9d46",
+          "body_sha256": "79d61171642428a74ce66da7708a0118e9bc682b4577f7c5411e13c81b849c81",
           "error": null,
-          "fetched_at": "2026-12-26T10:41:34.151Z"
+          "fetched_at": "2026-12-26T17:01:58.822Z"
         },
         "dynadot_market": {
           "url": "https://www.dynadot.com/market/user-listings/cryptoweed.com",
@@ -1539,9 +1539,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "5f1cae244d5fd7be223ffa5cb01e60ebcda06cc7d7fb4589364bd6b7fe9a3de7",
+          "body_sha256": "d008d3580e0ed676ff5f3a70ff95d0071588d55e8d375a6d7703f66232041a8e",
           "error": null,
-          "fetched_at": "2026-12-26T10:41:35.373Z"
+          "fetched_at": "2026-12-26T17:02:00.057Z"
         },
         "namecheap_market": {
           "url": "https://www.namecheap.com/market/buynow/cryptoweed.com/",
@@ -1551,9 +1551,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "e8d139c6e20f1cab093ef8d0ddd81e9e7c95acd361839732932263c3f7af46e0",
+          "body_sha256": "21f5a7da40ae78103deb368acdc83b02c99284a080b036b6f098f43c1c509d02",
           "error": null,
-          "fetched_at": "2026-12-26T10:41:36.630Z"
+          "fetched_at": "2026-12-26T17:02:01.294Z"
         }
       }
     }
