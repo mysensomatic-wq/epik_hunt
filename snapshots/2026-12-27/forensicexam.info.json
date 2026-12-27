@@ -1,7 +1,7 @@
 {
   "domain": "forensicexam.info",
   "date": "2026-12-27",
-  "queried_at": "2026-12-27T17:36:41.685Z",
+  "queried_at": "2026-12-27T23:23:22.485Z",
   "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
   "fields_hash": "5a4f9e3e883bfbb38c6a6bd438c72a1060916e1286897e4dd59ce3b736c0e3bc",
   "parsed": {
@@ -33,12 +33,12 @@
         "epik": {
           "url": "https://rdap.epik.com/domain/forensicexam.info",
           "http_status": 404,
-          "fetched_at": "2026-12-27T17:36:46.155Z"
+          "fetched_at": "2026-12-27T23:23:27.361Z"
         },
         "dynadot": {
           "url": "https://rdap.dynadot.com/domain/forensicexam.info",
           "http_status": 404,
-          "fetched_at": "2026-12-27T17:36:47.820Z"
+          "fetched_at": "2026-12-27T23:23:29.036Z"
         }
       }
     },
@@ -52,7 +52,7 @@
   },
   "raw": {
     "registrar": "NOT FOUND\n",
-    "tld": "TLD is not supported.\r\n>>> Last update of WHOIS database: 2026-12-27T17:36:42Z <<<\r\n\r\nTerms of Use: Access to WHOIS information is provided to assist persons in determining the contents of a domain name registration record in the registry database. The data in this record is provided by Identity Digital or the Registry Operator for informational purposes only, and accuracy is not guaranteed. This service is intended only for query-based access. You agree that you will use this data only for lawful purposes and that, under no circumstances will you use this data to (a) allow, enable, or otherwise support the transmission by e-mail, telephone, or facsimile of mass unsolicited, commercial advertising or solicitations to entities other than the data recipient's own existing customers; or (b) enable high volume, automated, electronic processes that send queries or data to the systems of Registry Operator, a Registrar, or Identity Digital except as reasonably necessary to register domain names or modify existing registrations. When using the Whois service, please consider the following: The Whois service is not a replacement for standard EPP commands to the SRS service. Whois is not considered authoritative for registered domain objects. The Whois service may be scheduled for downtime during production or OT&E maintenance periods. Queries to the Whois services are throttled. If too many queries are received from a single IP address within a specified time, the service will begin to reject further queries for a period of time to prevent disruption of Whois service access. Abuse of the Whois system through data mining is mitigated by detecting and limiting bulk query access from single sources. Where applicable, the presence of a [Non-Public Data] tag indicates that such data is not made publicly available due to applicable data privacy laws or requirements. Should you wish to contact the registrant, please refer to the Whois records available through the registrar URL listed above. Access to non-public data may be provided, upon request, where it can be reasonably confirmed that the requester holds a specific legitimate interest and a proper legal basis for accessing the withheld data. Access to this data provided by Identity Digital can be requested by submitting a request via the form found at https://www.identity.digital/about/policies/whois-layered-access/. The Registrar of Record identified in this output may have an RDDS service that can be queried for additional information on how to contact the Registrant, Admin, or Tech contact of the queried domain name. Identity Digital Inc. and Registry Operator reserve the right to modify these terms at any time. By submitting this query, you agree to abide by this policy.\r\n",
+    "tld": null,
     "tld_rdap": {
       "error": "HTTP 404"
     },
@@ -63,7 +63,7 @@
       "epik": {
         "url": "https://rdap.epik.com/domain/forensicexam.info",
         "status": 404,
-        "fetched_at": "2026-12-27T17:36:46.155Z",
+        "fetched_at": "2026-12-27T23:23:27.361Z",
         "body": {
           "errorCode": 404,
           "title": "Not Found",
@@ -77,7 +77,7 @@
       "dynadot": {
         "url": "https://rdap.dynadot.com/domain/forensicexam.info",
         "status": 404,
-        "fetched_at": "2026-12-27T17:36:47.820Z",
+        "fetched_at": "2026-12-27T23:23:29.036Z",
         "body": {
           "rdapConformance": [
             "rdap_level_0",
@@ -138,7 +138,7 @@
       }
     },
     "web": {
-      "captured_at": "2026-12-27T17:36:47.915Z",
+      "captured_at": "2026-12-27T23:23:29.130Z",
       "dns": {
         "a": [],
         "ns": [],
@@ -198,7 +198,7 @@
           "title": null,
           "body_sha256": "57f5351b99dc9ff2cc5a8a9fd33cd26ec591e2036662d4ea834b0bd320d5e3a3",
           "error": null,
-          "fetched_at": "2026-12-27T17:36:50.659Z"
+          "fetched_at": "2026-12-27T23:23:31.898Z"
         },
         "sedo": {
           "url": "https://sedo.com/search/details/?domain=forensicexam.info",
@@ -210,7 +210,7 @@
           "title": "Domain Details Page",
           "body_sha256": "e55b40992ebb65e2dbcb580232fb852c1825dc8570272be3a8d430119acce4a7",
           "error": null,
-          "fetched_at": "2026-12-27T17:36:52.327Z"
+          "fetched_at": "2026-12-27T23:23:33.669Z"
         },
         "atom": {
           "url": "https://www.atom.com/name/forensicexam",
@@ -220,9 +220,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "b3be6dd4a5ece1c9722c95a8f882aec9568e9f90277612225c7e42d40149fcfd",
+          "body_sha256": "f7ea836b765673045f288e519b39cf5d12f6c48fcd8bce685ded89a1ec2dd595",
           "error": null,
-          "fetched_at": "2026-12-27T17:36:53.568Z"
+          "fetched_at": "2026-12-27T23:23:34.897Z"
         },
         "dynadot_market": {
           "url": "https://www.dynadot.com/market/user-listings/forensicexam.info",
@@ -232,9 +232,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "16d04fa02cf67232d418aa3a7c25a8429487e55e98235ac2a644c67b4d7399bd",
+          "body_sha256": "21298dd063ab3a2c5f084645697771afebedd7ab9728f5f38bd74cf2404e2f9d",
           "error": null,
-          "fetched_at": "2026-12-27T17:36:54.861Z"
+          "fetched_at": "2026-12-27T23:23:36.127Z"
         },
         "namecheap_market": {
           "url": "https://www.namecheap.com/market/buynow/forensicexam.info/",
@@ -244,9 +244,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "5f22afc04e1615f039a19df5f3d579e0cee6610916af3439eefabec5bd2d4dd7",
+          "body_sha256": "7fd536da9e0226fb397a5e83d55ba81a23332a21022b9e936b0b28d71a715b97",
           "error": null,
-          "fetched_at": "2026-12-27T17:36:56.120Z"
+          "fetched_at": "2026-12-27T23:23:37.371Z"
         }
       }
     }
