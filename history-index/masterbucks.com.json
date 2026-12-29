@@ -1,7 +1,7 @@
 {
  "domain": "masterbucks.com",
- "generated_at": "2026-12-29T00:21:56.875Z",
- "head": "66f06379e0efc552290915a3edc76f07b037de2e",
+ "generated_at": "2026-12-29T11:51:02.962Z",
+ "head": "37368ba5497504a0c4a12678d0fd05afbc989002",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -24831,6 +24831,36 @@
    "raw_hash_ok": true,
    "hash_changed": true,
    "changed": [
+    "updated"
+   ],
+   "anomalies": [],
+   "first": false
+  },
+  {
+   "commit": "37368ba5497504a0c4a12678d0fd05afbc989002",
+   "committed_at": "2026-12-29T11:50:59Z",
+   "run_id": "52513932238",
+   "path": "snapshots/2026-12-29/masterbucks.com.json",
+   "blob": "708b79f797a38178531eed51226b8414af25f2bb",
+   "date": "2026-12-29",
+   "queried_at": "2026-12-29T11:49:28.868Z",
+   "fields_hash": "3921f59cc0083cd9eb8137391635d65c783a6f91f6a5cdec6b62dde2e61fa1fc",
+   "raw_hash": "ccb455c0664d6a73f8dd1ec9f393b674ab55e9b960a0e98bc4fd686768b99397",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
+    "abuse_phone",
+    "created",
+    "expires",
+    "nameservers",
+    "rdap_build",
+    "rdap_server",
+    "registrant_country",
+    "registrant_org",
+    "registrar",
+    "roid",
+    "status",
     "updated"
    ],
    "anomalies": [],
