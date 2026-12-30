@@ -1,9 +1,9 @@
 {
   "domain": "epikroidsarefake.org",
   "date": "2026-12-30",
-  "queried_at": "2026-12-30T11:24:07.187Z",
+  "queried_at": "2026-12-30T18:48:29.553Z",
   "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
-  "fields_hash": "291ba539dbd07dc99a32104a0c5fef168083bf3b22cae0b4de62519a418f1f12",
+  "fields_hash": "fbcfa9ca3ac29ede06c2afbfe4968607cd1215d1d04218e276b877a7d4451523",
   "parsed": {
     "domain": "epikroidsarefake.org",
     "registrar": "Epik LLC",
@@ -18,7 +18,7 @@
       "ns4.epik.com"
     ],
     "created": "2026-03-05T18:56:05.831Z",
-    "updated": "2026-12-30T11:24:10.532Z",
+    "updated": "2026-12-30T18:48:32.951Z",
     "expires": "2027-03-05T18:56:05.831Z",
     "registrant_org": "Anonymize LLC",
     "registrant_country": "US",
@@ -36,7 +36,7 @@
       ],
       "nameservers": [],
       "created": "2026-03-05T18:56:05Z",
-      "updated": "2026-12-30T11:24:00Z",
+      "updated": "2026-12-30T18:48:00Z",
       "expires": "2027-03-05T18:56:05Z",
       "registrant_org": "Anonymize LLC",
       "registrant_country": "US",
@@ -58,7 +58,7 @@
         "ns4.epik.com"
       ],
       "created": "2026-03-05T18:56:05.831Z",
-      "updated": "2026-12-30T11:24:10.532Z",
+      "updated": "2026-12-30T18:48:32.951Z",
       "expires": "2027-03-05T18:56:05.831Z",
       "registrant_org": null,
       "registrant_country": null,
@@ -77,10 +77,10 @@
         "epik": {
           "url": "https://rdap.epik.com/domain/epikroidsarefake.org",
           "http_status": 200,
-          "fetched_at": "2026-12-30T11:24:13.421Z",
+          "fetched_at": "2026-12-30T18:48:35.859Z",
           "registrar": "Epik LLC",
           "iana_id": "617",
-          "updated": "2026-12-30T11:24:00Z",
+          "updated": "2026-12-30T18:48:00Z",
           "expires": "2027-03-05T18:56:05Z",
           "status": [
             "clientTransferProhibited"
@@ -89,7 +89,7 @@
         "dynadot": {
           "url": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
           "http_status": 404,
-          "fetched_at": "2026-12-30T11:24:15.052Z"
+          "fetched_at": "2026-12-30T18:48:37.483Z"
         }
       }
     },
@@ -218,7 +218,7 @@
         },
         {
           "eventAction": "last update of RDAP database",
-          "eventDate": "2026-12-30T11:24:10.532Z"
+          "eventDate": "2026-12-30T18:48:32.951Z"
         }
       ],
       "entities": [
@@ -688,7 +688,7 @@
         },
         {
           "eventAction": "last update of RDAP database",
-          "eventDate": "2026-12-30T11:24:00Z"
+          "eventDate": "2026-12-30T18:48:00Z"
         }
       ],
       "status": [
@@ -814,7 +814,7 @@
       "epik": {
         "url": "https://rdap.epik.com/domain/epikroidsarefake.org",
         "status": 200,
-        "fetched_at": "2026-12-30T11:24:13.421Z",
+        "fetched_at": "2026-12-30T18:48:35.859Z",
         "body": {
           "objectClassName": "domain",
           "ldhName": "epikroidsarefake.org",
@@ -1182,7 +1182,7 @@
             },
             {
               "eventAction": "last update of RDAP database",
-              "eventDate": "2026-12-30T11:24:00Z"
+              "eventDate": "2026-12-30T18:48:00Z"
             }
           ],
           "status": [
@@ -1306,7 +1306,7 @@
       "dynadot": {
         "url": "https://rdap.dynadot.com/domain/epikroidsarefake.org",
         "status": 404,
-        "fetched_at": "2026-12-30T11:24:15.052Z",
+        "fetched_at": "2026-12-30T18:48:37.483Z",
         "body": {
           "rdapConformance": [
             "rdap_level_0",
@@ -1367,7 +1367,7 @@
       }
     },
     "web": {
-      "captured_at": "2026-12-30T11:24:15.065Z",
+      "captured_at": "2026-12-30T18:48:37.787Z",
       "dns": {
         "a": [
           "209.196.146.115"
@@ -1436,7 +1436,7 @@
           "title": null,
           "body_sha256": "57f5351b99dc9ff2cc5a8a9fd33cd26ec591e2036662d4ea834b0bd320d5e3a3",
           "error": null,
-          "fetched_at": "2026-12-30T11:24:18.528Z"
+          "fetched_at": "2026-12-30T18:48:41.368Z"
         },
         "sedo": {
           "url": "https://sedo.com/search/details/?domain=epikroidsarefake.org",
@@ -1448,7 +1448,7 @@
           "title": "Domain Details Page",
           "body_sha256": "e55b40992ebb65e2dbcb580232fb852c1825dc8570272be3a8d430119acce4a7",
           "error": null,
-          "fetched_at": "2026-12-30T11:24:20.238Z"
+          "fetched_at": "2026-12-30T18:48:42.932Z"
         },
         "atom": {
           "url": "https://www.atom.com/name/epikroidsarefake",
@@ -1458,9 +1458,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "2e273428d3941786ca2da233a43be505a2c032c051988bb4d83708767bbc6a58",
+          "body_sha256": "818e9ac55db8dc1013b992012e596f4471d9c8fb8f160cf12b1070f4e7ef21c9",
           "error": null,
-          "fetched_at": "2026-12-30T11:24:21.456Z"
+          "fetched_at": "2026-12-30T18:48:44.161Z"
         },
         "dynadot_market": {
           "url": "https://www.dynadot.com/market/user-listings/epikroidsarefake.org",
@@ -1470,9 +1470,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "1541dfb19deba5afe3c0948252e1120d86bc3290271b091b707e1be51ffba433",
+          "body_sha256": "f2e4966acc98858d9c74d5fd651ff55832ddcb1af9193f9df2d6d3b0a5188d67",
           "error": null,
-          "fetched_at": "2026-12-30T11:24:22.680Z"
+          "fetched_at": "2026-12-30T18:48:45.409Z"
         },
         "namecheap_market": {
           "url": "https://www.namecheap.com/market/buynow/epikroidsarefake.org/",
@@ -1482,9 +1482,9 @@
           "mentions": 0,
           "blocked": true,
           "title": "Just a moment...",
-          "body_sha256": "268227e195f822a0739b2615f75250f96d9f0e3601d183d18dca56811d3438a9",
+          "body_sha256": "78d520bb5233faa4e19ff99dcd019993a95c157d5e909816cd361eaf122b612e",
           "error": null,
-          "fetched_at": "2026-12-30T11:24:23.902Z"
+          "fetched_at": "2026-12-30T18:48:46.656Z"
         }
       }
     }
