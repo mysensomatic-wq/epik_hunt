@@ -1,7 +1,7 @@
 {
  "domain": "cryptoweed.com",
- "generated_at": "2026-12-29T19:20:21.873Z",
- "head": "66df8c1f72c20f7944738ce161bfa3d9b6f7ef0f",
+ "generated_at": "2026-12-30T01:00:48.650Z",
+ "head": "fc3c1c2a443522379c1a8e609f11e584a4fd67f5",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -25932,6 +25932,29 @@
    "date": "2026-12-29",
    "queried_at": "2026-12-29T19:18:04.334Z",
    "fields_hash": "cb7ba4391f7f0c9b48e653b06d4469fc14bbbdf727c15bb8acc3382ca6ab1b86",
+   "raw_hash": "419191658973d0c965e8ab4baffb95d5d71a13599c2cf4a60a9666b47e82c63a",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
+    "updated"
+   ],
+   "anomalies": [
+    "site_disabled",
+    "stale_sponsorship",
+    "status"
+   ],
+   "first": false
+  },
+  {
+   "commit": "fc3c1c2a443522379c1a8e609f11e584a4fd67f5",
+   "committed_at": "2026-12-30T01:00:45Z",
+   "run_id": "52650468291",
+   "path": "snapshots/2026-12-30/cryptoweed.com.json",
+   "blob": "85bcbc35527c3299e5224047c85246bc55adf24e",
+   "date": "2026-12-30",
+   "queried_at": "2026-12-30T00:59:03.091Z",
+   "fields_hash": "53192d6a5a2070db826f6eb7ad38603a9274a9ea3b9475fe9ab7ba5db9775cc0",
    "raw_hash": "419191658973d0c965e8ab4baffb95d5d71a13599c2cf4a60a9666b47e82c63a",
    "fields_hash_ok": true,
    "raw_hash_ok": true,
