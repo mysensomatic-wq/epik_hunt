@@ -1051,6 +1051,10 @@
     {
       "date": "2026-12-31",
       "hash": "be8fc13415f68b0dd9dcd9b9f128e183173bd7e7afe6a109f4beb1862143bf89"
+    },
+    {
+      "date": "2027-01-01",
+      "hash": "9835eda60cc6f913ce2b5a4b7d9519b8a34a309721d9330bf98ebed476bc77ce"
     }
   ],
   "epikroidsarefake.com": [
@@ -2111,6 +2115,10 @@
     {
       "date": "2026-12-31",
       "hash": "3c720d79f3b19c9124cbb421037776460ff7286a87a6dfeffe8fcf6725a25a77"
+    },
+    {
+      "date": "2027-01-01",
+      "hash": "ab41f4de781a79793f030b611666ec9eca5aaa82c7ba1f44c78ab4e62b92a479"
     }
   ],
   "masterbucks.com": [
@@ -3165,6 +3173,10 @@
     {
       "date": "2026-12-31",
       "hash": "28a01414a7f1f45354add1585e58ec8c0323bf33d0cd887bdf5ac6f4d6fd8b0d"
+    },
+    {
+      "date": "2027-01-01",
+      "hash": "3921f59cc0083cd9eb8137391635d65c783a6f91f6a5cdec6b62dde2e61fa1fc"
     }
   ],
   "epikroidsarefake.org": [
@@ -4219,6 +4231,10 @@
     {
       "date": "2026-12-31",
       "hash": "d75b04ee21f3de6ed3c7014f40061dbfa48c7cfe922e72895865a1f8476c6304"
+    },
+    {
+      "date": "2027-01-01",
+      "hash": "7feada5b5261b0a25925f443e7cbef97801eec2519e9b9dedaa74a221e80170c"
     }
   ],
   "forensicexam.info": [
@@ -5032,6 +5048,10 @@
     },
     {
       "date": "2026-12-31",
+      "hash": "5a4f9e3e883bfbb38c6a6bd438c72a1060916e1286897e4dd59ce3b736c0e3bc"
+    },
+    {
+      "date": "2027-01-01",
       "hash": "5a4f9e3e883bfbb38c6a6bd438c72a1060916e1286897e4dd59ce3b736c0e3bc"
     }
   ]
