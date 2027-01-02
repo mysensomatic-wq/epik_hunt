@@ -1,7 +1,7 @@
 {
  "domain": "epikroidsarefake.org",
- "generated_at": "2027-01-01T19:13:29.381Z",
- "head": "db02ff4d45ad1323269a41c387dd31033646e1ab",
+ "generated_at": "2027-01-02T01:00:23.816Z",
+ "head": "9c9dc0b90e8b8438804921508ae1a90d02491952",
  "repo": "mysensomatic-wq/epik_hunt",
  "versions": [
   {
@@ -25819,6 +25819,25 @@
     "registrar",
     "registrar_iana_id",
     "status",
+    "updated"
+   ],
+   "anomalies": [],
+   "first": false
+  },
+  {
+   "commit": "9c9dc0b90e8b8438804921508ae1a90d02491952",
+   "committed_at": "2027-01-02T01:00:20Z",
+   "run_id": "53226178511",
+   "path": "snapshots/2027-01-02/epikroidsarefake.org.json",
+   "blob": "9a09be73755709616b95d6c36b160c1f1c563059",
+   "date": "2027-01-02",
+   "queried_at": "2027-01-02T00:58:15.538Z",
+   "fields_hash": "5ae1055a4b7afe63effc12d5959a56dbd5baae70f9b8b64e38532c1739f49212",
+   "raw_hash": "10c306fd56bf7dc8f6737fabdfefd491d1523efeca3da15c5af35f8da55f6b9f",
+   "fields_hash_ok": true,
+   "raw_hash_ok": true,
+   "hash_changed": true,
+   "changed": [
     "updated"
    ],
    "anomalies": [],
